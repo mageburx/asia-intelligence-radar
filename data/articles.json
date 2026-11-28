@@ -40,6 +40,338 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "b44e06f94229294ff29e",
+    "country": "Coreia do Sul",
+    "category": "Automóvel",
+    "source": "Google News · 한국 – 자동차",
+    "source_type": "Imprensa / agregador",
+    "source_id": "kr-auto",
+    "publisher": "매일경제 마켓",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IS3dvWVdPZkRCNHNFOTNzbU5tRU5EdGwxMkxfZjc2cWVfNkllRHdfSkwxc0xBTk5WNFFFTUR1NXZoRERkbGNLNEVVY2JkSEdUREE?oc=5",
+    "original_title": "올해 들어 국내 신규 등록된 전동화 차량 80만대 돌파 - 매일경제 마켓",
+    "original_summary": "올해 들어 국내 신규 등록된 전동화 차량 80만대 돌파 매일경제 마켓",
+    "published_at": "2026-11-28T22:01:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Crescimento e PIB"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Este ano, o número de veículos eletrificados recém-registados no país ultrapassou os 800 000 - Maeil Business Newspaper",
+    "translated_summary": "Este ano, o número de veículos eletrificados recém-registados no país ultrapassou os 800 000 Maeil Business Newspaper Market",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:23+00:00"
+  },
+  {
+    "id": "ca9b4e094c3c9601f561",
+    "country": "Portugal",
+    "category": "Política",
+    "source": "RTP Notícias · País",
+    "source_type": "Imprensa / agregador",
+    "source_id": "pt-politics-rtp",
+    "publisher": "RTP Notícias · País",
+    "url": "https://www.rtp.pt/noticias/pais/carneiro-acusa-primeiro-ministro-de-afrontar-o-pais-e-pede-intervencao-de-seguro_v1782290",
+    "original_title": "Carneiro acusa primeiro-ministro de afrontar o país e pede intervenção de Seguro",
+    "original_summary": "José Luís Carneiro acusa o primeiro-ministro de afrontar o país e pede a intervenção do presidente da República no caso do IVA Zero. A recusa do Governo em aplicar a norma levou a críticas da esquerda à direita.",
+    "published_at": "2026-11-28T21:19:48+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
+    "id": "3691134b6aee1b300fe5",
+    "country": "Portugal",
+    "category": "Economia",
+    "source": "RTP Notícias · Economia",
+    "source_type": "Imprensa / agregador",
+    "source_id": "pt-economy-rtp",
+    "publisher": "RTP Notícias · Economia",
+    "url": "https://www.rtp.pt/noticias/conversa-capital/alteracoes-ao-isp-e-perder-um-grau-de-liberdade-muito-grande-avisa-ministra-do-ambiente-e-da-energia_v1782077",
+    "original_title": "Alterações ao ISP é \"perder um grau de liberdade muito grande\", avisa ministra do Ambiente e da Energia",
+    "original_summary": "A ministra do Ambiente e da Energia considera que, pôr em prática as alterações para o Imposto sobre os Produtos Petrolíferos e Energéticos (ISP), aprovadas na Assembleia da República para o Orçamento do Estado para 2027, representam \"perder um grau de liberdade muito grande\".",
+    "published_at": "2026-11-28T21:19:48+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
+    "id": "b07f2e71c508fa546807",
+    "country": "Coreia do Sul",
+    "category": "Automóvel",
+    "source": "Google News · 한국 – 자동차",
+    "source_type": "Imprensa / agregador",
+    "source_id": "kr-auto",
+    "publisher": "연합뉴스",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ueGdvRnNqdDVnVW1CRGswWmRMa2o2aGlPYUFnX3Vqb2NaSW53eVRFZGNyUkFBZUVSRThITkZTVVpLdERkRnNXbGZEb1hXNmxReXBTU0hwVktqZXl0c2htM9IBYEFVX3lxTE5ueGdvRnNqdDVnVW1CRGswWmRMa2o2aGlPYUFnX3Vqb2NaSW53eVRFZGNyUkFBZUVSRThITkZTVVpLdERkRnNXbGZEb1hXNmxReXBTU0hwVktqZXl0c2htMw?oc=5",
+    "original_title": "'자동차 과잉생산' 미국 주장 물음표…사실과 다른 수치 인용 - 연합뉴스",
+    "original_summary": "'자동차 과잉생산' 미국 주장 물음표…사실과 다른 수치 인용 연합뉴스",
+    "published_at": "2026-11-28T20:31:31+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Indústria e produção"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Dúvidas sobre a alegação dos EUA de \"sobreprodução automóvel\"... Citação de números que não correspondem à realidade - Yonhap News",
+    "translated_summary": "Ponto de interrogação sobre a alegação dos EUA de \"sobreprodução automóvel\"... Citação de números que não correspondem aos factos Yonhap News",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:20+00:00"
+  },
+  {
+    "id": "43495664f9e6c998bf49",
+    "country": "Portugal",
+    "category": "Política",
+    "source": "RTP Notícias · País",
+    "source_type": "Imprensa / agregador",
+    "source_id": "pt-politics-rtp",
+    "publisher": "RTP Notícias · País",
+    "url": "https://www.rtp.pt/noticias/politica/pcp-considera-que-problema-e-o-governo-concretizar-o-orcamento_n1782277",
+    "original_title": "PCP considera que problema é o Governo concretizar o Orçamento",
+    "original_summary": "\"O problema do orçamento não é apenas, ou não é de forma substancial, aquilo que o Governo agora diz que não quer concretizar. Isso é mau. Mas a questão grossa é aquilo que o Governo diz que está disposto a concretizar\", afirmou Paulo Raimundo.",
+    "published_at": "2026-11-28T20:00:43+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
+    "id": "516e73c2dceb361f23ef",
+    "country": "Portugal",
+    "category": "Economia",
+    "source": "RTP Notícias · Economia",
+    "source_type": "Imprensa / agregador",
+    "source_id": "pt-economy-rtp",
+    "publisher": "RTP Notícias · Economia",
+    "url": "https://www.rtp.pt/noticias/politica/pcp-considera-que-problema-e-o-governo-concretizar-o-orcamento_n1782277",
+    "original_title": "PCP considera que problema é o Governo concretizar o Orçamento",
+    "original_summary": "\"O problema do orçamento não é apenas, ou não é de forma substancial, aquilo que o Governo agora diz que não quer concretizar. Isso é mau. Mas a questão grossa é aquilo que o Governo diz que está disposto a concretizar\", afirmou Paulo Raimundo.",
+    "published_at": "2026-11-28T20:00:43+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
+    "id": "823841d816268dbd594c",
+    "country": "Braga",
+    "category": "Atualidade",
+    "source": "O MINHO · Braga",
+    "source_type": "Imprensa / agregador",
+    "source_id": "braga-ominho",
+    "publisher": "O MINHO",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTXM5NG41dExITGVScjJzUk1NaUpKNkEyZm90YVYwSC1nU1M4bVBvN3kwOE5kclNkTFFFUUFkZU95bTdSU1JXcWQ3c1ZVeUZkS0ZqcV9BN2VQYXRibDFGYjBRRnpDY01DbzlmZUJqN1ZJNkpscEVXdzhmd2laaGsxb3I1TjhtYjdoS1lrRjhFTGo3WlBYSGpPdUxBQzZCTV9V?oc=5",
+    "original_title": "Mecânico que morreu em acidente de trabalho em Braga deixou viúva e cinco filhos - O MINHO",
+    "original_summary": "Mecânico que morreu em acidente de trabalho em Braga deixou viúva e cinco filhos O MINHO",
+    "published_at": "2026-11-28T19:51:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
+    "id": "e5d713486fb003bae50e",
+    "country": "Braga",
+    "category": "Atualidade",
+    "source": "Braga TV · Braga",
+    "source_type": "Imprensa / agregador",
+    "source_id": "braga-bragatv",
+    "publisher": "Braga TV · Braga",
+    "url": "https://bragatv.pt/acidente-laboral-em-braga-rouba-a-vida-a-mecanico-de-vila-verde-deixa-mulher-e-cinco-filhos/",
+    "original_title": "Acidente laboral em Braga rouba a vida a mecânico de Vila Verde: deixa mulher e cinco filhos",
+    "original_summary": "A morte de Artur Gomes Carvalho, de 45 anos, está a causar profunda consternação em Vila Verde. O mecânico, residente na freguesia de Pico de São Cristóvão, perdeu a vida na sequência de um acidente de trabalho ocorrido ao final da tarde de sexta-feira, 27 de novembro, numa oficina situada na zona industrial de Frossos, […]",
+    "published_at": "2026-11-28T19:49:48+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
+    "id": "5ce36db756c2b9d43d3b",
+    "country": "Índia",
+    "category": "Política",
+    "source": "Google News · India – Politics",
+    "source_type": "Imprensa / agregador",
+    "source_id": "in-politics",
+    "publisher": "The New Indian Express",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeG03Sm04dW8zMjYwbk5uU2l6S3dxZ0NOU1I5ZHBSSURnb3dKX0NrQXBHdklFVzZYaHNNeWZHbDVWTDk2Xy1fbjg2T3dXdW5sUFNpRHlKbHhwa2ZlV25YdlR5N0tud0h1R3ZRY1dtTXFHMFgtQ0JndFgwNkVKRXVLUkZJVFZYWkgxNXJPNVhsR182eTlJeGfSAaMBQVVfeXFMTU5yb3ZIVTF2azl4N0E3bzN3LXRnWVVUbnZfZ3hNSEhLb3dRNlNtMUQ3Z2xPYmJfQzhuZEx1S1JXVUhLX3pYeGVSSVNuamV5QTAzY19aeXdEY3VQRFl5VDVSTjVBSlJrQ2lOd3pQSUwySVNpbDYyeW1mTFR4UWFCanZsUTEzRGRraGxkOGFRMkRhYlJ4cHU3eGpMSXlwY2gteHBXZw?oc=5",
+    "original_title": "U.S. tariff lever to push trade talks - The New Indian Express",
+    "original_summary": "U.S. tariff lever to push trade talks The New Indian Express",
+    "published_at": "2026-11-28T19:23:52+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Tarifas e comércio"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Alavanca pautal dos EUA para impulsionar as negociações comerciais – The New Indian Express",
+    "translated_summary": "Alavanca pautal dos EUA para impulsionar as negociações comerciais The New Indian Express",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:05+00:00"
+  },
+  {
+    "id": "916d74d4624870be7faf",
+    "country": "Braga",
+    "category": "Atualidade",
+    "source": "Diário do Minho · Braga",
+    "source_type": "Imprensa / agregador",
+    "source_id": "braga-diario-minho",
+    "publisher": "Diário do Minho",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQblhjSTNKRGUxczV0VWZPNTNnamc1UjI2eFJfa0txZDlPNU9XaGpkNUhPa3JNZnJjTlQzdkJiSXU5akNaemJtcjg3ZVNlazRSVi1MVWlBX0lmbE1pZjhxZkxSTDJkampTMW5pUmM5d19rb2VMV04yc05iNjE4REZIeFd5RkRLRXloQUxfQUhyREtQQkpmT2RxWTlyejRVOWUtX25tWE1RTFhoV01KSExJbU45V3pPV0lqZTViUHBpRkFwXzQtelp4NkxMUnRNUGhmd2tYS29tTUjSAd4BQVVfeXFMTk1TeFluVWJmUndadXhwUkFlalZJTEdmRk5PVkFXS0pKckdxZUQ5UnhuNUhPaHhUeGUtaGozTVFYNUROLWtGSmNTMk5TYlVQUlM4TWh4c0VYam45SXlFcTUzRzhKY3EtYU9aZWZ1ZG54MU9hakJjVmprZlllVTJROFA3ODVuUmZqSU5KcmVUM3JNWjJRRkNkQkd1UkhpekhSblcyZDBpbVNWdFZiU20yYTN2cTlpWFBuNzR3M1JpbG93RzBFeTRncWhDRm5jVWdYSHdIV3FtZWk3MDVQb2dn?oc=5",
+    "original_title": "Arquidiocese de Braga viveu em Fafe momentos de fé, comunhão e cultura - Diário do Minho",
+    "original_summary": "Arquidiocese de Braga viveu em Fafe momentos de fé, comunhão e cultura Diário do Minho",
+    "published_at": "2026-11-28T19:01:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
+    "id": "1d270c7cba9349a33f3d",
+    "country": "Bosch",
+    "category": "Pessoas",
+    "source": "Bosch · Estratégia e resultados (DE)",
+    "source_type": "Imprensa / agregador",
+    "source_id": "bosch-strategy-de",
+    "publisher": "Anwalt.de",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQUE1zNEQtUno3c25xdDRpT2c5VklQMEJSTFlLdFhoWldTYThhSzh0LWxhT0xRSEpzSU5zQVc3RVVkSzdqeGFYWndISFUwT29pck1rT01PRDdIRGJUQ18tLUJlY1ctam14QzRnTzVLVUR4Y1ZoR3JfZU5OYThTNHhPaTNselBzbXZ0NU85YlVialZhUmtzaDVDU0xBZ2M4YklkWmR0ZHREWU45YXh5WkhHNTI3QzZDd1NXWVNqSVhHWHRYdEc3RkdMcTRwQ0ZqdVR6ZjVtLXdSejE1RWg0VTR6N0dDWUlqZXE0Q0ZPX0VGX3UxYi1GSVFQVm03VQ?oc=5",
+    "original_title": "Bosch-Abfindung 2026/2027 kranke Mitarbeiter sollten vor Aufhebungsvertrag Berufsunfähigkeitsversicherung prüfen lassen - Anwalt.de",
+    "original_summary": "Bosch-Abfindung 2026/2027 kranke Mitarbeiter sollten vor Aufhebungsvertrag Berufsunfähigkeitsversicherung prüfen lassen Anwalt.de",
+    "published_at": "2026-11-28T17:53:05+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Emprego e reorganização"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Indemnização da Bosch 2026/2027 Os colaboradores doentes devem verificar o seguro de invalidez profissional antes do acordo de rescisão - Anwalt.de",
+    "translated_summary": "Indemnização da Bosch 2026/2027 Os colaboradores doentes devem mandar verificar o seu seguro de invalidez profissional antes de celebrarem um acordo de rescisão Anwalt.de",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:16+00:00"
+  },
+  {
+    "id": "c36e632923320047f6f1",
+    "country": "Índia",
+    "category": "Automóvel",
+    "source": "ETAuto · Indústria automóvel",
+    "source_type": "Imprensa / agregador",
+    "source_id": "in-etauto-industry",
+    "publisher": "ETAuto · Indústria automóvel",
+    "url": "https://auto.economictimes.indiatimes.com/news/industry/assam-grants-45-day-relief-on-vehicle-safety-devices-transport-group-halts-strike/136252596",
+    "original_title": "Assam grants 45-day relief on vehicle safety devices; transport group halts strike",
+    "original_summary": "The Assam transport department has granted commercial vehicle owners 45 days to update speed limiting device and vehicle location tracking device details on the VAHAN portal, prompting transport associations to temporarily call off their strike.",
+    "published_at": "2026-11-28T17:29:15+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "Assam concede 45 dias de isenção para os dispositivos de segurança dos veículos; grupo de transportes suspende greve",
+    "translated_summary": "O Departamento de Transportes de Assam concedeu aos proprietários de veículos comerciais 45 dias para atualizarem os dados dos dispositivos limitadores de velocidade e dos dispositivos de localização dos veículos no portal VAHAN, o que levou as associações de transportes a suspenderem temporariamente a sua greve.",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:19+00:00"
+  },
+  {
+    "id": "a9b5a601a653e3d27441",
+    "country": "Índia",
+    "category": "Automóvel",
+    "source": "ETAuto · Indústria automóvel",
+    "source_type": "Imprensa / agregador",
+    "source_id": "in-etauto-industry",
+    "publisher": "ETAuto · Indústria automóvel",
+    "url": "https://auto.economictimes.indiatimes.com/news/industry/sp-downgrades-tata-motors-pv-jlr-ratings-as-weak-luxury-car-business-weighs-on-earnings/136252353",
+    "original_title": "S&P downgrades Tata Motors PV, JLR ratings as weak luxury car business weighs on earnings",
+    "original_summary": "S&P Global Ratings downgraded Tata Motors Passenger Vehicles' long-term rating to ‘BBB-’ from ‘BBB’ and JLR's rating to ‘BB+’ from ‘BBB-’, citing weak profitability and negative cash flows at the British luxury carmaker.",
+    "published_at": "2026-11-28T17:25:17+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "A S&P desce a notação da Tata Motors PV e da JLR, uma vez que o fraco negócio de automóveis de luxo pesa nos resultados",
+    "translated_summary": "A S&P Global Ratings rebaixou a notação de longo prazo da Tata Motors Passenger Vehicles de \"BBB\" para \"BBB-\" e a notação da JLR de \"BBB-\" para \"BB+\", citando a fraca rentabilidade e os fluxos de caixa negativos da fabricante britânica de automóveis de luxo.",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:22+00:00"
+  },
+  {
+    "id": "a6e8906b26e93b1f91e7",
+    "country": "Braga",
+    "category": "Atualidade",
+    "source": "Diário do Minho · Braga",
+    "source_type": "Imprensa / agregador",
+    "source_id": "braga-diario-minho",
+    "publisher": "Diário do Minho",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZU94Q0lnNlVFOHhQejBQTk1XRjZFbmVpZUtSU2VQMURUaVVLTG1qOUZFQXBXQTRUdnEzSEZaOGdtTUlJQkRCSFVlZC1vcWNVUHVha25GMTFieVdxODFFU2FvMkptT3Z3UXYwcFBiNWxBZHBtNWlzZV9YX0hjaVpidF92RWc0U1FyelJXX1BpV0NNZmtMRXJyZkVta25TMGF4VlhxRVdEWGtSN1NjSlFETWxzaW1sdDBQUmNuNTE2ZVdlWmFPRFhEa2p4TFFOWGIxOFVlcGJFNl9VdlXSAeABQVVfeXFMT0V2OHNMX0ZEOFhkaHRaZ0owZWgtM3J6cmJYRUg3czNYVTdOUHZUM2tEajBXYTZrR2kxYW5MUjNES0RzR05xc2pPSlBtajBWS3l0SUxDMnhzaS1MdlhXMmhmZ2U5TnlHeDA1ZzVubFdRc3ZqWXY2bjl6OU9VbUZpTnJod3h4V1BIR2FyN2hlZWNReTE2THBFZ3ZwN0pPWEhtQjN3d25NcFY3aWVkc1oxX3RudXFta19KMHpjTDlGaWtrOC1Mc3hTQ05fWnFpd1N4UEw2TzlQV0dPZ3F6cjU2bjY?oc=5",
+    "original_title": "Cruz Vermelha de Braga ganha apoio para tornar sala de convívio «mais feliz» - Diário do Minho",
+    "original_summary": "Cruz Vermelha de Braga ganha apoio para tornar sala de convívio «mais feliz» Diário do Minho",
+    "published_at": "2026-11-28T17:09:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
+    "id": "fe6d17c8a460fc9f1b51",
+    "country": "Japão",
+    "category": "Economia",
+    "source": "Google News · Economia · Japão",
+    "source_type": "Imprensa / agregador",
+    "source_id": "jp-economy",
+    "publisher": "日本経済新聞",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EaDJMalBIWHJiQTJvWFRNN0xCekxoemhrRml0dThIYUNUajg4aHBPUTFZaWplTVl2dFpXZ2dQcUN5aUx1T28zZEwwc0FKXzNWNS0tOWZFdjZ6M3ZhcW1feEV2ZFZTNGNSaDVEcQ?oc=5",
+    "original_title": "[FT]中国、「ヤルタ2.0」に祝杯 - 日本経済新聞",
+    "original_summary": "[FT]中国、「ヤルタ2.0」に祝杯 日本経済新聞",
+    "published_at": "2026-11-28T17:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Crescimento e PIB"
+    ],
+    "translation_status": "translated",
+    "translated_title": "[FT] China brinda à \"Ialta 2.0\" - Nikkei",
+    "translated_summary": "[FT] China brinda à \"Ialta 2.0\" Nikkei",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:31+00:00"
+  },
+  {
+    "id": "d055e0f02ed82b71502a",
+    "country": "Alemanha",
+    "category": "Automóvel",
+    "source": "Google News · Deutschland – Automobilindustrie",
+    "source_type": "Imprensa / agregador",
+    "source_id": "de-auto",
+    "publisher": "WELT",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQd2RTMmQ5M1djVWVNOFdqUmFxQVRfMlVwM1RCSU1QOHAwbW9iUEoxVkFLT3pESEdla2FhanRJQXhYUks3Y0FNZDViMmtfUjFYRGRGWGdUTUVZQ25lMll1QXVKSlpnZEg2VC1XbUx4clplQ25xSlpITUFEUFRVYy1wTGw1SVR4dlhuT3RHMUFZaTljNkNNVmdmeVR5SEh5bFZmR3VRbkE0Nm4yR1g3Q0I3ckI0U3pOYWVlWVBYdzFnUGxwYURCVUY3MGNKZ3VvMUFycWx3RFkyXzZMZFZWWEVFeG9rNzZmMk0?oc=5",
+    "original_title": "Künstliche Intelligenz: Chat-Bot statt Händler? Wie BMW die Zukunft des Autokaufs plant - WELT",
+    "original_summary": "Künstliche Intelligenz: Chat-Bot statt Händler? Wie BMW die Zukunft des Autokaufs plant WELT",
+    "published_at": "2026-11-28T15:51:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Indústria e produção"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Inteligência artificial: chatbot em vez de concessionário? Como a BMW planeia o futuro da compra de automóveis - WELT",
+    "translated_summary": "Inteligência artificial: chatbot em vez de concessionário? Como a BMW planeia o futuro da compra de automóveis WELT",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:02+00:00"
+  },
+  {
     "id": "09c2e98500073913c41d",
     "country": "Alemanha",
     "category": "Automóvel",
@@ -100,6 +432,26 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "0a56f437deae111c10a3",
+    "country": "Taiwan",
+    "category": "Política",
+    "source": "Google News · 台灣 – 政治",
+    "source_type": "Imprensa / agregador",
+    "source_id": "tw-politics",
+    "publisher": "Yahoo 財經",
+    "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOQi12MkhxYXJxVFdnbWpzUzc5a1hCT0U0SkZUMFRFUFl0bEpJajF4LTRHTExtRHlfTTdCTXdibVI5OTBRSUtEYmw3NTNaOW5hU193eUNNMWRHY1BubWF1VWVlVkVETWVrUmlmWE1vZVlEQnpQMXlUYzQxOVp1aU9EUG1rZS00aUZjZGNSZ0NGd0FsZkdPVDBpM0FuUk40YzhQXzR3UXo2ZjY5ZE1FR3hyaFFrd19CM1ZyTXFTQ1VIa1FjSVZxODZURmx0MXUxTlZmbS15LTZMaUVZMW96NGpjMG9PYk5ZbWx5bEZJemVib3lLZnNqOXRIUXlXbVAzdmY2RmRhbDBkUlZsOS0wT3NPMEdpX1RTblU3TG94ZU9leVFqUEJiT0JucHc3NTh6anVfdjFMVFNUMzRyQ1djUk9KTjZpVXVWdXA3R1VMRFZRTU1kdWJ1RThCOXVUX0pZamFDQllCX1JhUGlaRU1yb3AxWW5YVmlZQUlQbVVySks4NUJMZkdFWEp1R1pHWEYyUQ?oc=5",
+    "original_title": "台灣選民支持廢除「非核家園」能源政策 核電重啟進程添動能 - Yahoo 財經",
+    "original_summary": "台灣選民支持廢除「非核家園」能源政策 核電重啟進程添動能 Yahoo 財經",
+    "published_at": "2026-11-28T14:58:31+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "Os eleitores de Taiwan apoiam a abolição da política energética \"Taiwan sem energia nuclear\". O processo de reativação da energia nuclear ganha impulso - Yahoo Finanças",
+    "translated_summary": "Os eleitores taiwaneses apoiam a abolição da política energética \"Taiwan sem energia nuclear\". O processo de reativação da energia nuclear ganha impulso. Yahoo Finanças",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:47+00:00"
   },
   {
     "id": "ffd9da98909409e413a4",
@@ -187,6 +539,26 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "de180ba484269e4c17ab",
+    "country": "Japão",
+    "category": "Automóvel",
+    "source": "Google News · japonês",
+    "source_type": "Imprensa / agregador",
+    "source_id": "japan-auto-search",
+    "publisher": "オートバイ流通新聞",
+    "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNT21ReExNN2dRcHc2NnNZRDFqMk5NajJIeE1kM2VUelh4NzJaRmxra0xzcE9FYzVrc1g1bmc5MlBndVo1dHJDUDE5bnZVQ0dCdFIxUjdrSGpzelZsQm5yWmhBUEowd0ZDcUVCdTliU2Utd0w3M0U0a3V5amRRc1lxWW83TG45SFk0c19GeE5IOVBOZzNLQ0dmMmpLdV9EWGhaOHkxdEdZbW8xaU9RS2oySFp0QlkxeUpFVlRaYWVIeHAyQVFZNWtpQk4zQmNWNGNZLXpwWGhONGVGOHFaNzNiMlctYzBnaHhpRkRyM2lNdVZOXzJuUzVXeGZZR0huX3pzU3J6YkxKSmFUZGVkbWM4SkN0d041QlVibXEwTnl0YldlT2VRU1JXZHp6eDAtRnZkN3NSSGpRRVhkdkxRdXhwdnZLYUdWWTkx?oc=5",
+    "original_title": "東京・江の島でモビリティイベント 日本輸入自動車組合 ドゥカティ、BMW Motorrad、プロトが出展 - オートバイ流通新聞",
+    "original_summary": "東京・江の島でモビリティイベント 日本輸入自動車組合 ドゥカティ、BMW Motorrad、プロトが出展 オートバイ流通新聞",
+    "published_at": "2026-11-28T13:15:14+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "Evento de mobilidade em Tóquio e Enoshima Associação Japonesa de Importadores de Automóveis Ducati, BMW Motorrad e Proto expõem - Jornal de Distribuição de Motociclos",
+    "translated_summary": "Evento de mobilidade em Enoshima, Tóquio Associação Japonesa dos Importadores de Automóveis Ducati, BMW Motorrad e Proto participam na exposição Jornal de Distribuição de Motociclos",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:46:59+00:00"
   },
   {
     "id": "d730bd31fe7337a6fa24",
@@ -1138,6 +1510,28 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "7dc220f2c8b2d98aca62",
+    "country": "Coreia do Sul",
+    "category": "Política",
+    "source": "Google News · 한국 – 정치",
+    "source_type": "Imprensa / agregador",
+    "source_id": "kr-politics",
+    "publisher": "대한민국 정책브리핑",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE10SUpRdXNZV1E0aTZtX21ieXhBREhmOElYajItbTZxdWpkQ3RkbXJmdDZVWi1xZldvdG5OeHFpbFFLSWtseDdUTE9hY1JLX0Nabko0aXRvSEx1aExnZlBQdEp0THF2YlNOTE5ieA?oc=5",
+    "original_title": "국군사관학교 창설추진단 12월 2일 출범…범정부 준비 본격화 - 대한민국 정책브리핑",
+    "original_summary": "국군사관학교 창설추진단 12월 2일 출범…범정부 준비 본격화 대한민국 정책브리핑",
+    "published_at": "2026-11-28T05:16:14+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Eleições e governação"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Lançamento da Equipa de Promoção da Criação da Academia Militar Nacional a 2 de dezembro… Preparativos interministeriais em pleno andamento - Resumo de Políticas da República da Coreia",
+    "translated_summary": "Lançamento da Equipa de Promoção da Criação da Academia Militar Nacional a 2 de dezembro… Início dos preparativos a nível governamental Briefing sobre as Políticas da República da Coreia",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:05+00:00"
+  },
+  {
     "id": "f83945a5116a3f481e27",
     "country": "Índia",
     "category": "Economia",
@@ -1153,6 +1547,26 @@
     "topics": [
       "Investimento e empresas"
     ],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
+    "id": "100b1ac6224a18a5f8dd",
+    "country": "Portugal",
+    "category": "Automóvel",
+    "source": "Google News · Indústria automóvel portuguesa",
+    "source_type": "Imprensa / agregador",
+    "source_id": "pt-auto-search",
+    "publisher": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdERiY0ZyUHVPaWxpVWMwOEwtN19sNHp2UDJSd0tfdWY4NW9mc2xUcTdQcFZ1d0VDalNxbEtoY2JRX0Fjd3pWN1E5WkZlQ3JSN2VwdlFmSXUtRTlidm92SnEzeUlpcDRYVU50TG1jempfUExhMERiNGlfTFdEekZxbnRn?oc=5",
+    "original_title": "3 equívocos comuns que os usuários têm sobre as baterias de veículos elétricos. - Vietnam.vn",
+    "original_summary": "3 equívocos comuns que os usuários têm sobre as baterias de veículos elétricos. Vietnam.vn",
+    "published_at": "2026-11-28T04:10:50+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
     "translation_status": "pending",
     "translated_title": "",
     "translated_summary": "",
@@ -1269,6 +1683,28 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "d6470b3597913802b13c",
+    "country": "Taiwan",
+    "category": "Automóvel",
+    "source": "Google News · 台灣 – 汽車產業",
+    "source_type": "Imprensa / agregador",
+    "source_id": "tw-auto",
+    "publisher": "蕃新聞",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9na1lEVldTMmZ1SUVLcVVoNzA0YmNZZlJRcUMtYzNaSGFJaGZmNWR2b0tsbWM5Q251aU1UaFpMZGlITXBLZEI2bzlUWnVDR2xQYWc?oc=5",
+    "original_title": "一台電動車開成一座劇場天馬戲「Recircus移動綠劇場」從人才流失出發，拿下ISO 20121永續驗證 - 蕃新聞",
+    "original_summary": "一台電動車開成一座劇場天馬戲「Recircus移動綠劇場」從人才流失出發，拿下ISO 20121永續驗證 蕃新聞",
+    "published_at": "2026-11-28T04:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Veículos elétricos"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Um carro elétrico transformado num teatro ambulante: \"Recircus Teatro Verde Móvel\" parte da fuga de talentos e obtém a certificação de sustentabilidade ISO 20121 - FTV News",
+    "translated_summary": "Um carro elétrico transformado num teatro itinerante. O \"Recircus — Teatro Verde Itinerante\" parte da fuga de talentos e obtém a certificação de sustentabilidade ISO 20121. FanNews",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:02+00:00"
   },
   {
     "id": "6a07eff40dd340d080cb",
@@ -2097,6 +2533,29 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "1ba58cd5e40c03808c14",
+    "country": "Coreia do Sul",
+    "category": "Automóvel",
+    "source": "Google News · 한국 – 자동차",
+    "source_type": "Imprensa / agregador",
+    "source_id": "kr-auto",
+    "publisher": "IT조선",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WaGVJZ2pzNXVDdE5LNlVYdjZRYXA1WXlPN21YR1RzaW5YUFBxZ3pRY0o1UXRBQldTRTlENDkxUUk4QXo0NkhUeFAydWk4M3Y3TkN0R24xMFVGS0VyZkpCOHFvanhKT1ZXU3RPaFdtOXLSAXRBVV95cUxPNWkyb0VlVVBHUWd2UGZSUl90U2pocmNuYUtISXBSU1BfT3c2NHcydktPWDl6bDJVWmlYellMd3NoME1LYWRGQ3FSQlpDSXc5WnUxZ2h1OUgyZVlwTjB6VHdIaXNCYnlOa2p4SFhUMjMtLUt4VQ?oc=5",
+    "original_title": "“배터리 떼고 세금 깎고”… 정부, '반값'으로 현대차 구하기 - IT조선",
+    "original_summary": "“배터리 떼고 세금 깎고”… 정부, '반값'으로 현대차 구하기 IT조선",
+    "published_at": "2026-11-27T22:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Baterias",
+      "Eleições e governação"
+    ],
+    "translation_status": "translated",
+    "translated_title": "\"Remover a bateria e reduzir os impostos\"... O governo compra automóveis da Hyundai a \"metade do preço\" - IT Chosun",
+    "translated_summary": "\"Remover a bateria e reduzir os impostos\"... O governo compra automóveis da Hyundai a \"metade do preço\" IT Chosun",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:28+00:00"
+  },
+  {
     "id": "0478fce5161e97bc8908",
     "country": "Dinamarca",
     "category": "Política",
@@ -2135,6 +2594,26 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "bd5a827de182f407137b",
+    "country": "Taiwan",
+    "category": "Política",
+    "source": "Google News · 台灣 – 政治",
+    "source_type": "Imprensa / agregador",
+    "source_id": "tw-politics",
+    "publisher": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UQ205R0VlZmxXdm9fZ2pKTktPVG9NaWFBTGlqSlVFWkZ5M2s4MWJfT01zV3BtVkJ1S3VGZ1djcU5GcUt3cE9TUUZ5X0tPTjlNQjA5aXNR0gFbQVVfeXFMUGlibXFfUkJaY1l2M3BLUzJtNlpiQ2R2MU41eGJqd2xheTM3YkFJM0VJZVpfbkw4SEdBYXNZY2U3NjRNWnB2U3FFSzhfaFB1cW5DUkdONzlrandlSQ?oc=5",
+    "original_title": "ETLM最新報告 9大駭客組織 鎖定台灣攻擊 - 自由財經",
+    "original_summary": "ETLM最新報告 9大駭客組織 鎖定台灣攻擊 自由財經",
+    "published_at": "2026-11-27T21:30:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "Último relatório da ETLM: 9 grandes grupos de hackers têm Taiwan como alvo de ataques - Liberty Business",
+    "translated_summary": "Último relatório da ETLM: 9 grandes grupos de hackers têm Taiwan como alvo de ataques — Liberty Times Net",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:54+00:00"
   },
   {
     "id": "ae28bd70bf91d2df2e57",
@@ -2447,6 +2926,26 @@
     "translated_summary": "Política financeira - Economista Felbermayr: as decisões orçamentais põem em risco a confiança na Alemanha Deutschlandfunk",
     "translated_lang": "pt",
     "last_translation_attempt_at": "2026-11-27T23:27:22+00:00"
+  },
+  {
+    "id": "c9514b81053e7f86dff4",
+    "country": "Coreia do Sul",
+    "category": "Política",
+    "source": "Google News · 한국 – 정치",
+    "source_type": "Imprensa / agregador",
+    "source_id": "kr-politics",
+    "publisher": "대한민국 정책브리핑",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13Wk82LUk0MHRVSm9TbFlZcUd0TTVkdDBUVEN5VGVEX3JXMEx6b0JXa2pJS1BuZFd2dXgtZ2NhM3U5YjlZczBwdkNLdmlmSGZwa21CS3pTSE16WlhuUTllX0VrMFBrMC1xcUY0RA?oc=5",
+    "original_title": "내년부터 국가자격시험에 전파탐지기…첨단기기 부정행위 차단 - 대한민국 정책브리핑",
+    "original_summary": "내년부터 국가자격시험에 전파탐지기…첨단기기 부정행위 차단 대한민국 정책브리핑",
+    "published_at": "2026-11-27T19:39:12+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "Detetores de ondas de rádio nos exames nacionais de qualificação a partir do próximo ano… Prevenção de fraudes com dispositivos avançados - Resumo de políticas da República da Coreia",
+    "translated_summary": "Detetores de ondas de rádio nos exames nacionais de qualificação a partir do próximo ano… Política da Coreia do Sul para impedir fraudes com dispositivos avançados – Comunicado de imprensa",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:14+00:00"
   },
   {
     "id": "bc52c104b1668063ea59",
@@ -2850,6 +3349,28 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "c1b9afa6372b95cebc80",
+    "country": "Alemanha",
+    "category": "Economia",
+    "source": "Google News · Economia · Alemanha",
+    "source_type": "Imprensa / agregador",
+    "source_id": "de-economy",
+    "publisher": "Allgemeine Zeitung",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMG1fVUs5WlloZlFjYTFvV1dVQmNEQ3ExUi1VeV9hQi1ucUZnZldZdks4cDhNdHhzR0lIV3U1Y2ZQRFlQOHdaS3lqU3N1U0RvUFk3Zk5aNjQ0Rlh3WGU0aHZCcE1ZcGlnSnp0d24xLVpab1Fzb0ZqWXEtRHRnYWtibzlQakd4T2Fob2l6cTdJem93OUozcXdGYlJCVVRBOUdaanhmNlgtd3JwWmRrazFzQTdob1RCdENYYUxGak13U0dzZzFjVGxVT0VxYjFQSjQ3V0E?oc=5",
+    "original_title": "2027 werden mehr als eine Million neue Elektroautos erwartet - Allgemeine Zeitung",
+    "original_summary": "2027 werden mehr als eine Million neue Elektroautos erwartet Allgemeine Zeitung",
+    "published_at": "2026-11-27T18:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Veículos elétricos"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Prevê-se que em 2027 haja mais de um milhão de novos automóveis elétricos - Allgemeine Zeitung",
+    "translated_summary": "Prevê-se que em 2027 haja mais de um milhão de novos automóveis elétricos Allgemeine Zeitung",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:37+00:00"
+  },
+  {
     "id": "a66c0b11ab99310affc0",
     "country": "Índia",
     "category": "Política",
@@ -3183,6 +3704,28 @@
     "translated_summary": "Opinião: Notícias do dia: Orçamento, SAP, Johann Wadephul, Gendern Spiegel",
     "translated_lang": "pt",
     "last_translation_attempt_at": "2026-11-27T23:26:57+00:00"
+  },
+  {
+    "id": "92e164187b011f637d36",
+    "country": "Índia",
+    "category": "Economia",
+    "source": "Google News · Economia · Índia",
+    "source_type": "Imprensa / agregador",
+    "source_id": "in-economy",
+    "publisher": "www.pib.gov.in",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fV0dlbW5ZSzdhVExJNXp0NVQ0Wmh5cjFpdk95bHpXSTdLdnI2RlNlU2ZocVotejZkOGU0ZHpEbTFlRVYyaWFYZEpsNzd4U1czc3RsOGUxWGtKam5TTzhVbEVXS19zMWF4?oc=5",
+    "original_title": "Free Trade Agreements open new markets for Rajasthan's farmers, artisans, women, MSMEs, workers and youth: Commerce Secretary in Jaipur - www.pib.gov.in",
+    "original_summary": "Free Trade Agreements open new markets for Rajasthan's farmers, artisans, women, MSMEs, workers and youth: Commerce Secretary in Jaipur www.pib.gov.in",
+    "published_at": "2026-11-27T16:21:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Crescimento e PIB"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Os Acordos de Comércio Livre abrem novos mercados para os agricultores, artesãos, mulheres, PME, trabalhadores e jovens do Rajastão: Secretário do Comércio em Jaipur - www.pib.gov.in",
+    "translated_summary": "Os Acordos de Comércio Livre abrem novos mercados para os agricultores, artesãos, mulheres, PME, trabalhadores e jovens do Rajastão: Secretário do Comércio em Jaipur www.pib.gov.in",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:42+00:00"
   },
   {
     "id": "9860e237233622da686d",
@@ -3600,6 +4143,26 @@
     "last_translation_attempt_at": "2026-11-27T15:00:29+00:00"
   },
   {
+    "id": "727d58521b2d09bf465a",
+    "country": "Singapura",
+    "category": "Automóvel",
+    "source": "Google News · Singapore – Automotive",
+    "source_type": "Imprensa / agregador",
+    "source_id": "sg-auto",
+    "publisher": "riauone.com",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQelc1XzVlTVFiSE9JNTVpR2JRTGFRN1BPLWNYd2dXVXlfTHFPem1LUW5JaDFoc0ZVZ19MNzU5NktCMnRuOEVKLU9McWNteFFHYUVvVklBbzFRVHFabm53bmRnMnJvWEU2Q1duXzllUGVaQnU0VnhrNUNaaFRDMndvdTJGLTBPWXBXRnFGcjRzcFhmSWRGS3JOQzQ5OUZWOWpGRk9BTXIzQU11bDNUclNlbjJINmNzM2ZXVTNteVJreFNKWjF4OG85VkI5S2lLeHI5?oc=5",
+    "original_title": "XPENG Accelerates Global Physical AI Expansion at the 2026 Guangzhou International Automobile Exhibition - riauone.com",
+    "original_summary": "XPENG Accelerates Global Physical AI Expansion at the 2026 Guangzhou International Automobile Exhibition riauone.com",
+    "published_at": "2026-11-27T14:46:09+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "A XPENG acelera a expansão global da IA física no Salão Internacional do Automóvel de Cantão de 2026 - riauone.com",
+    "translated_summary": "A XPENG acelera a expansão global da IA física no Salão Internacional do Automóvel de Cantão de 2026 riauone.com",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:13+00:00"
+  },
+  {
     "id": "e1d0f30194a58c6f1286",
     "country": "Índia",
     "category": "Automóvel",
@@ -3950,6 +4513,26 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "beac7ed06c544ed8bae9",
+    "country": "Taiwan",
+    "category": "Política",
+    "source": "Google News · 台灣 – 政治",
+    "source_type": "Imprensa / agregador",
+    "source_id": "tw-politics",
+    "publisher": "TVBS新聞",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UZUZKZG9qNDQ5U0Y3ZzE4WVdCREZxdnJBYnJwX2JWRGl2UWZhYktmNDk2OURHcHhoNTFnUzdnZlFVYlhMaWk1LXlsdlJJOTg?oc=5",
+    "original_title": "影音／美國升息台灣不跟？央行利率政策走自己的路 - TVBS新聞",
+    "original_summary": "影音／美國升息台灣不跟？央行利率政策走自己的路 TVBS新聞",
+    "published_at": "2026-11-27T14:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "Vídeo/Taiwan não segue o aumento das taxas de juro dos EUA? A política de taxas de juro do Banco Central segue o seu próprio caminho - TVBS News",
+    "translated_summary": "Vídeo/Taiwan não segue o aumento das taxas de juro dos EUA? A política de taxas de juro do Banco Central segue o seu próprio caminho TVBS News",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:59+00:00"
   },
   {
     "id": "db600984aba0b295c3f9",
@@ -4737,6 +5320,28 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "cf634ed256187a0bfd31",
+    "country": "Portugal",
+    "category": "Economia",
+    "source": "Google News · Economia portuguesa",
+    "source_type": "Imprensa / agregador",
+    "source_id": "pt-economy-search",
+    "publisher": "Jornal de Negócios",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQTRNbUVudV9CbXIwdUc1eXB3R2wyclFnXzQ1R21kQ3FFRm1mTmVVSHVTQnBFcEExcDUySmgxaXVKYktjYkc0d0Y1WWNyYWx1Y2VXbXgySGk5aXotZVBWM2VPaC1DSjZWeHFfdGI3Y3lwN1RlS3hwMGtxRlFsZlBUMW5ueTd4eVFYQTRJODlCSkFlWXdodGJzTzRiclZOelZHSm9mLXdCUXE5NVBPVndYUWpVc3lmeXphbndSbTNxWm1tZjZRd25tQlZObVYxTTg?oc=5",
+    "original_title": "Um quinto das exportações e dos ativos financeiros concentrados em Espanha - Jornal de Negócios",
+    "original_summary": "Um quinto das exportações e dos ativos financeiros concentrados em Espanha Jornal de Negócios",
+    "published_at": "2026-11-27T13:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Tarifas e comércio"
+    ],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
     "id": "d5f476875cf87aac56cc",
     "country": "Japão",
     "category": "Política",
@@ -4947,6 +5552,26 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "1b04cb8682ca32b62b5e",
+    "country": "Portugal",
+    "category": "Automóvel",
+    "source": "Google News · Indústria automóvel portuguesa",
+    "source_type": "Imprensa / agregador",
+    "source_id": "pt-auto-search",
+    "publisher": "Revistacarros",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMVBsbkR3TkY4aFZtT3EtV2N5d3VfMUFjLXhFS1BmVEVXM1pEaFlPcUhjWTVMRzlkRWJIMnY5X2JwMkV2RE1jWUJJbFo3aUJsQVY2WFRDR01selhWZzV5eEkyUlVXZ3YwMUtNUEJWQWRJX3NSejZna3JkMk91WTZfQ2ZXUU92dw?oc=5",
+    "original_title": "Amazon vai vender carros na Europa e já escolheu o país - Revistacarros",
+    "original_summary": "Amazon vai vender carros na Europa e já escolheu o país Revistacarros",
+    "published_at": "2026-11-27T12:37:13+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
     "id": "20909442f75bea037d66",
     "country": "Singapura",
     "category": "Política",
@@ -4989,6 +5614,26 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "8c39ef4b6a2d0cf48634",
+    "country": "Alemanha",
+    "category": "Economia",
+    "source": "Google News · Economia · Alemanha",
+    "source_type": "Imprensa / agregador",
+    "source_id": "de-economy",
+    "publisher": "MDR.de",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUEphZjRLX0UtUFdLZlA2amlrZkp0TkVORllQUGRSU3M5WmRZeDVyNFlIc2kyT0hVWk5OWDlSS044WWw5eE9kTXp2VWpCZHlKM0VodmEySW9XQ1hiX0VWSWlyVmFDenhXTXZrZGx6UTV2MTlDQlJmMXp1TjFpNFBWcFlGcHp5M2duM3Z5QWxNZmQxRTcwZDZIM0lBNkVQOFY1c1RuTHE4QkhiVDNRUGNXTURJcGNEYWR1SmE2N3dNanhNWWJ3RzhvQTdrQVM3YVpWaXpvZTJTMWZrUjhpejVPM240cHQ?oc=5",
+    "original_title": "\"Kampagne der Angst\" - Verdi schildert Einschüchterungsversuche vor Amazon-Streik - MDR.de",
+    "original_summary": "\"Kampagne der Angst\" - Verdi schildert Einschüchterungsversuche vor Amazon-Streik MDR.de",
+    "published_at": "2026-11-27T12:25:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "\"Campanha do medo\" – O Verdi descreve as tentativas de intimidação antes da greve na Amazon – MDR.de",
+    "translated_summary": "\"Campanha do medo\" – O Verdi descreve as tentativas de intimidação antes da greve na Amazon MDR.de",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:34+00:00"
   },
   {
     "id": "ec006df773c01a12d66c",
@@ -5583,6 +6228,26 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "abe47aa981c453e60b87",
+    "country": "Portugal",
+    "category": "Economia",
+    "source": "Google News · Economia portuguesa",
+    "source_type": "Imprensa / agregador",
+    "source_id": "pt-economy-search",
+    "publisher": "Jornal de Negócios",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYnBCTmo3UWlCTlVsYll5WjFKUGFCbXEyYkFEMVYwcmJfVnZ1aE9lZFdBUTNLTmFpVXY2eDBMSTIzOUhwNG5qQ1Y1SWRQUGxsQU4yaXEwS2hOaHlZRVZERHpJb1lyWDNxTUpUN0RHRGdzSTd5VVM3ZXF1RWdGc2J3Wmh6N2Y2MGxPUjlGeGNvS1JlS0tWYWdDTlhDMU56SXFFSlczUVlpZ3o0dTA1ZUNBWHRIR2VueWVFeHQ3alBEUVdzNk0xcEdJ?oc=5",
+    "original_title": "Audax quer faturar 200 milhões em Portugal até 2030 e admite aquisições - Jornal de Negócios",
+    "original_summary": "Audax quer faturar 200 milhões em Portugal até 2030 e admite aquisições Jornal de Negócios",
+    "published_at": "2026-11-27T11:30:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
     "id": "46e4d08587eb17d6eb2e",
     "country": "Dinamarca",
     "category": "Economia",
@@ -5787,6 +6452,29 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "ab305f95abb61f4a23a1",
+    "country": "Taiwan",
+    "category": "Política",
+    "source": "Google News · 台灣 – 政治",
+    "source_type": "Imprensa / agregador",
+    "source_id": "tw-politics",
+    "publisher": "銳傳媒",
+    "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxPd1plRVlMMXZOLThJMFZ1aU5id0hXa29WSjI0Q2FaWmRXQlNiZ0xrMlltTFRfMWRPNkpDdm5vT1ZUUjV2Unp4UDRUajB5YjhJdEpvWWR4NFVNYmJ0UVB1elYwSE5mVll3bmtqR3FHRTBvS2x1c19MVldnVVhZOXZYZlJaMG9tNlJNc3o2VTRYR1RlanJEbFNLLXNkbkd0YURyZ1VmczU0NjZ6UWJUeVdXSlYtTjNjbzVQMTZEbWtCX2VQeE5FaC1PTVdSM1VwdlZXMHFKMWtLaFVYZUZTSGRiNnkzMUtzZm53a0lJeEl2RnZkVEQ0YXQyZnU3VGxXSURGMkpjQzlWeVpXTHIxRTBLZ2xucU4xZEdEdHRLbUhWTm13MU5PdXllaXBtSU1BTlJsMjJFemgyYzRKTkpYRXhvZ0ZEQQ?oc=5",
+    "original_title": "讓世界因台灣更好 林佳龍：外交經濟互相幫助「深化國際合作」 - 銳傳媒",
+    "original_summary": "讓世界因台灣更好 林佳龍：外交經濟互相幫助「深化國際合作」 銳傳媒",
+    "published_at": "2026-11-27T11:17:57+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Geopolítica",
+      "Crescimento e PIB"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Tornar o mundo um lugar melhor graças a Taiwan. Lin Chia-lung: A diplomacia e a economia ajudam-se mutuamente a \"aprofundar a cooperação internacional\" - Rti Media",
+    "translated_summary": "Tornar o mundo um lugar melhor graças a Taiwan. Lin Chia-lung: A diplomacia e a economia ajudam-se mutuamente a \"aprofundar a cooperação internacional\". Rti Media",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:51+00:00"
   },
   {
     "id": "51d6647ae2516b5d33bc",
@@ -6111,6 +6799,28 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "691411b69086002a73a1",
+    "country": "Índia",
+    "category": "Economia",
+    "source": "Google News · Economia · Índia",
+    "source_type": "Imprensa / agregador",
+    "source_id": "in-economy",
+    "publisher": "pib.gov.in",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rdFBMUWtaeC1WMnNuYzF3Y25XN3RVLWM2QUZKSmtKMGZsU08xdW01RHg2MUN0bDFWUFN1V0tlSTJ1alVqejIwQ2I3aVBNRFlMcXpUVlMzaWo5QThXb0JiXzl6NA?oc=5",
+    "original_title": "Dr Abhilaksh Likhi, Union Secretary Visits College of Fishery Science, Nagpur; Interacts with Fisheries students, Highlights Emerging Opportunities in Fisheries, Aquaculture, entrepreneurship and the Blue Economy - pib.gov.in",
+    "original_summary": "Dr Abhilaksh Likhi, Union Secretary Visits College of Fishery Science, Nagpur; Interacts with Fisheries students, Highlights Emerging Opportunities in Fisheries, Aquaculture, entrepreneurship and the Blue Economy pib.gov.in",
+    "published_at": "2026-11-27T10:44:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Crescimento e PIB"
+    ],
+    "translation_status": "translated",
+    "translated_title": "O Dr. Abhilaksh Likhi, Secretário da União, visita a Faculdade de Ciências da Pesca de Nagpur; interage com estudantes de pesca e destaca as oportunidades emergentes na pesca, na aquacultura, no empreendedorismo e na economia azul - pib.gov.in",
+    "translated_summary": "O Dr. Abhilaksh Likhi, Secretário da União, visita a Faculdade de Ciências da Pesca de Nagpur; Interage com estudantes de Pescas e destaca as oportunidades emergentes nas Pescas, na Aquacultura, no Empreendedorismo e na Economia Azul pib.gov.in",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:45+00:00"
   },
   {
     "id": "4d7eaddc7104307f21b4",
@@ -7382,6 +8092,28 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "9c3b28cab011ef1ea86f",
+    "country": "Coreia do Sul",
+    "category": "Economia",
+    "source": "Google News · Economia · Coreia do Sul",
+    "source_type": "Imprensa / agregador",
+    "source_id": "kr-economy",
+    "publisher": "한국경제",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93S1Z1ZWVieGxvS2hJMEtoNW9VbzZ0WTY5a1NiT1RiLUxFZ0htTktjSWtuTF9VTXI5MWFsNzY1N1ZGTG5HMU1LQ18wbXdwdG5yU1NTZzd6a3NmZw?oc=5",
+    "original_title": "金, 고점 대비 30% 뚝…월가선 바닥론 솔솔 - 한국경제",
+    "original_summary": "金, 고점 대비 30% 뚝…월가선 바닥론 솔솔 한국경제",
+    "published_at": "2026-11-27T08:59:15+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Crescimento e PIB"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Ouro cai 30% em relação ao pico… Wall Street começa a falar em fundo - The Korea Economic Daily",
+    "translated_summary": "Ouro cai 30% em relação ao pico... Wall Street sussurra sobre o fundo do poço na economia sul-coreana",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:39+00:00"
+  },
+  {
     "id": "46bf7a6bc8588abea83d",
     "country": "Portugal",
     "category": "Economia",
@@ -8280,6 +9012,26 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "aae2a83fdebde81a166d",
+    "country": "Coreia do Sul",
+    "category": "Política",
+    "source": "Google News · 한국 – 정치",
+    "source_type": "Imprensa / agregador",
+    "source_id": "kr-politics",
+    "publisher": "대한민국 정책브리핑",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GSVhyUkJVQUlkVWxvcDFONFNVX01JZE9pWllBbFdhTlZ1UmZpWW9BdFY5VmZYU0lZSmx4YjVlOXE2d2hiUTJFUjYzUEw2aXBXQWsxZEZRN1Jkc1JBeXllQUVwalY4RU1wc3J6Tg?oc=5",
+    "original_title": "질병·심신장애 전역자 병역면탈 의심 땐 관련 자료 확인 - 대한민국 정책브리핑",
+    "original_summary": "질병·심신장애 전역자 병역면탈 의심 땐 관련 자료 확인 대한민국 정책브리핑",
+    "published_at": "2026-11-27T07:24:44+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "Verificação de documentos relacionados em caso de suspeita de evasão ao serviço militar por parte de pessoas dispensadas devido a doenças ou deficiências físicas e mentais - Resumo de políticas da República da Coreia",
+    "translated_summary": "Informações sobre as políticas da República da Coreia em caso de suspeita de evasão ao serviço militar por parte de pessoas dispensadas devido a doenças ou deficiências físicas e mentais",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:11+00:00"
   },
   {
     "id": "67882af90f078bd5a6af",
@@ -10822,6 +11574,26 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "bf25ee27776b2c2e447e",
+    "country": "Singapura",
+    "category": "Economia",
+    "source": "Google News · Economia · Singapura",
+    "source_type": "Imprensa / agregador",
+    "source_id": "sg-economy",
+    "publisher": "The Straits Times",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc2VUdEFTdFZxaDZCRG1US2dQSDlCVnlwQ3Q4Tk9OQmd6RlQta0xBTnpJOWoyLU9iMTFOZWxmbXVkYm5CMEtCT1hhcEhvUHBKa1hIc00yRGpSaVBobHRfM0hkQUd3RmVMNTVsNUhlVTBQSGs5Z0ZPU2ZwTmJrNTVzOThxQVFZUWozNmdxWGxpZVVkLTRZVnhfRmtPNGJ6a2FtZFZRajBad0Ixem5ubTRfOG4tMzluaXljRUxFcjlCVVIxNzZFX3Q4V3Z5eHBsUQ?oc=5",
+    "original_title": "Real incomes in S’pore rise but at slower pace in 2026, with smaller gains for lower-wage workers - The Straits Times",
+    "original_summary": "Real incomes in S’pore rise but at slower pace in 2026, with smaller gains for lower-wage workers The Straits Times",
+    "published_at": "2026-11-27T03:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
     "id": "988e151db8156c47b261",
     "country": "China",
     "category": "Política",
@@ -11833,6 +12605,28 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "164a084bf2ec05d28033",
+    "country": "Taiwan",
+    "category": "Política",
+    "source": "Google News · 台灣 – 政治",
+    "source_type": "Imprensa / agregador",
+    "source_id": "tw-politics",
+    "publisher": "自由財經",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0a0lkLWp5U3JuT0ZXTDJNZXBONGxhZFdEV19kSG92bFBFRjRycVA1RDl2R3dJZmJXeFFJTjljQ1hoMjRtTVRpRDVoVmtZM0FKX0VLZ1RNSGx0d0ZxZFIw0gFkQVVfeXFMT2dfTWowc1NPX0k4c3B1clVzTkJYdVVQTFNwaGhHY0tfc29TZzF3RUlFQ3BVSldZTWM0VFptRzlmYWRfbHdsNzlyZ1V3ZWtvc3dZWUJhdURGcFA4bjNRWnNtZnJLVg?oc=5",
+    "original_title": "9大駭客組織鎖定台灣！前英國情報局專家示警：半導體成重要目標 - 自由財經",
+    "original_summary": "9大駭客組織鎖定台灣！前英國情報局專家示警：半導體成重要目標 自由財經",
+    "published_at": "2026-11-27T01:16:05+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Semicondutores"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Nove grandes grupos de hackers têm Taiwan na mira! Ex-especialista dos serviços de informações britânicos alerta: os semicondutores tornaram-se um alvo importante - Liberty Times Net",
+    "translated_summary": "Nove grandes grupos de hackers têm Taiwan na mira! Ex-especialista dos serviços de informações britânicos alerta: os semicondutores tornaram-se um alvo importante — Liberty Times Net",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:57+00:00"
+  },
+  {
     "id": "0d72cc9f76079f712ca4",
     "country": "China",
     "category": "Automóvel",
@@ -12606,6 +13400,28 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "19d364dc4209b41d50af",
+    "country": "Singapura",
+    "category": "Automóvel",
+    "source": "Google News · Singapore – Automotive",
+    "source_type": "Imprensa / agregador",
+    "source_id": "sg-auto",
+    "publisher": "Asia Business Outlook",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUEZWcEdQdjdkX3lUTEZtLTIxdFRzMFZaMXJncDdXZGh1SXhIdEtNNUdjLXJRMnNLVnNONlJ3bXRfN3NzeU1BdW9oVThhR05Gejc3YVhYbnd0TjBUUGxDdE5JMTZOUENodE50bUpqTWtpT1pPRTZLcEZ4UC0xanZtOVY4TmJCYVF1YklmZE13N194WmMwRkFLT2EwZ1d5ckdnN3J1bGp4cFlRY3FoWlVHNUtTQUh2YlJTTGc?oc=5",
+    "original_title": "Schneider Electric Launches New 720kW EV Charger in Hong Kong - Asia Business Outlook",
+    "original_summary": "Schneider Electric Launches New 720kW EV Charger in Hong Kong Asia Business Outlook",
+    "published_at": "2026-11-26T23:01:19+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Veículos elétricos"
+    ],
+    "translation_status": "translated",
+    "translated_title": "A Schneider Electric lança novo carregador de veículos elétricos de 720 kW em Hong Kong - Asia Business Outlook",
+    "translated_summary": "A Schneider Electric lança novo carregador de veículos elétricos de 720 kW em Hong Kong Asia Business Outlook",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:10+00:00"
+  },
+  {
     "id": "0df441b9783bf7f6de49",
     "country": "Coreia do Sul",
     "category": "Automóvel",
@@ -13118,6 +13934,28 @@
     "last_translation_attempt_at": "2026-11-26T22:20:00+00:00"
   },
   {
+    "id": "1976c63292bc039d6cfa",
+    "country": "Portugal",
+    "category": "Economia",
+    "source": "Google News · Economia portuguesa",
+    "source_type": "Imprensa / agregador",
+    "source_id": "pt-economy-search",
+    "publisher": "CNN Portugal",
+    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNTVdJRk9rdEl3eWoxOEcta3JmUkFQWEExRmN3MHNWSE0wMmo4NjNYeHY1ZXVhUm1IZDFNRXhxbUJ1ZmlrTl9scXF6LU1sOV9NNURXNTNhTVBCZDZJeXc1NF9CRG9MMkhSNzc4NlMtaklpYlRYOGJLRXFKZF9HMk1mdVJFYzVfZVFmTDR1U3ZWQ0ctcE1LTWo0S0RaUXZBSVlveTFlSWFnclpSb1NKdnFlUzluWGkxQTF4a2c0anRiS1NJY0djSm1mbGRWSzMtMVJaSmVGeWFiVkR6Wm9zalRvTTEwYTB6aHhFRmJ2bER6b25PZjhRbjFoRkdKX0dpbW1yRGpmRGFwNTRXaHB5dHRaeFJCTDlTS0NiTlNuemcwU3ZfWFVF?oc=5",
+    "original_title": "\"As leis que saem do Parlamento aplicam-se a todos os portugueses: às famílias, às empresas e até, imagine-se, ao Governo e ao primeiro-ministro\" - CNN Portugal",
+    "original_summary": "\"As leis que saem do Parlamento aplicam-se a todos os portugueses: às famílias, às empresas e até, imagine-se, ao Governo e ao primeiro-ministro\" CNN Portugal",
+    "published_at": "2026-11-26T21:57:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Investimento e empresas"
+    ],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
     "id": "9cf91c5dc4af1a68f9ed",
     "country": "Alemanha",
     "category": "Política",
@@ -13351,6 +14189,29 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "f2ed858d729bd79ef3f1",
+    "country": "Japão",
+    "category": "Automóvel",
+    "source": "Google News · japonês",
+    "source_type": "Imprensa / agregador",
+    "source_id": "japan-auto-search",
+    "publisher": "東洋経済オンライン",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTUE1aQUtrSUFBR1N1RDJlUi1LXzFVMDI2ck1YVDdhMFBBYTJBOXJOdXBpeUhNRnU4VWxydWl5Q2pXNm11VnVkbjFnWlZpWGM4SUZDc2NPZ0xQbHM?oc=5",
+    "original_title": "｢買うならトヨタ一択｣日本車好き40代男性が《中国のEV》を長時間ドライブ､運転後に口にした｢正直な感想｣ - 東洋経済オンライン",
+    "original_summary": "｢買うならトヨタ一択｣日本車好き40代男性が《中国のEV》を長時間ドライブ､運転後に口にした｢正直な感想｣ 東洋経済オンライン",
+    "published_at": "2026-11-26T21:01:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Toyota",
+      "Crescimento e PIB"
+    ],
+    "translation_status": "translated",
+    "translated_title": "\"Se fosse para comprar, escolheria a Toyota.\" Um homem na casa dos 40 anos, fã de carros japoneses, faz uma longa viagem num \"veículo elétrico chinês\" e partilha as suas \"impressões sinceras\" após a condução - Toyo Keizai Online",
+    "translated_summary": "\"Se fosse para comprar, escolheria a Toyota.\" Um homem na casa dos 40 anos, fã de automóveis japoneses, faz uma longa viagem num \"veículo elétrico chinês\" e partilha as suas \"impressões sinceras\" após a condução. Toyo Keizai Online",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:46:56+00:00"
   },
   {
     "id": "a1a2cc292a0b0a34ed5b",
@@ -17956,6 +18817,28 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "7ef4d3e831186e71cbb3",
+    "country": "Singapura",
+    "category": "Política",
+    "source": "Google News · Singapore – Politics",
+    "source_type": "Imprensa / agregador",
+    "source_id": "sg-politics",
+    "publisher": "Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORFZpTTZrb3dkU1FzYlN1WHREX1NTZFNLS0YzNUgxeDFJLTd6TDIxNXhkVHAwYktPdTVTUW91VW5rbUhxTmE2OFVBSUNrN3Z0YVE3SE5LaGQ4a2pTZlhIRFlENzBNYkJTRGY4Y2l3QU13U3d3eXRvSEV0dElfUXA0Z0FCeTNVVm02MXpyREg4MFhoV0Rna2xpQmxYbERTZUtjTHJuTUcxdmZhaDh6Znl0dUEtWQ?oc=5",
+    "original_title": "Singapore Is ‘Very Disappointed’ by Trump’s Proposed Tariff Hike - Bloomberg.com",
+    "original_summary": "Singapore Is ‘Very Disappointed’ by Trump’s Proposed Tariff Hike Bloomberg.com",
+    "published_at": "2026-11-26T10:32:38+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Tarifas e comércio"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Singapura está \"muito desiludida\" com o aumento de tarifas proposto por Trump - Bloomberg.com",
+    "translated_summary": "Singapura está \"muito desapontada\" com o aumento das tarifas proposto por Trump Bloomberg.com",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:07+00:00"
+  },
+  {
     "id": "f1eb8a22bc8747cda360",
     "country": "Índia",
     "category": "Política",
@@ -18369,6 +19252,28 @@
     "original_summary": "CPF scheme not a way to suppress domestic consumption, potential US tariffs a surprise: DPM Gan CNA",
     "published_at": "2026-11-26T10:00:00+00:00",
     "first_seen_at": "2026-11-27T14:59:33+00:00",
+    "topics": [
+      "Tarifas e comércio"
+    ],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
+    "id": "c174f604148cdac0758c",
+    "country": "Singapura",
+    "category": "Economia",
+    "source": "Google News · Economia · Singapura",
+    "source_type": "Imprensa / agregador",
+    "source_id": "sg-economy",
+    "publisher": "The Straits Times",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeWt0YTdhWnJGWjZEZ28wSVp2SU5Xb3F2SVlSSF9rQXlRS05TcUs3U2NTbmFIc0gyeTlKbTRxUE52TUxJazVSOE5PazhsU2lGcktoYlpNeEVNdXdxVUlaVmhrcHZrTDlXN2V1MHF2Yk83R0ZIU2pVQU9lc1ctZVJDdXJULVJzUW9FQmNsbHAteDFFUTZTMzFnblhudUoteEFMVlI3TVo0d2VyT1RibkNPY1pvd3B6OERBMlZHRUJTR2Jnam1HVGthTW43d0wtbEFNWW0wOUxQbWdFVFdlbTJrZzdDTjF2dWgzaXFv?oc=5",
+    "original_title": "Over $9 billion of S’pore goods affected by US tariffs; trade deal will involve compromises: DPM Gan - The Straits Times",
+    "original_summary": "Over $9 billion of S’pore goods affected by US tariffs; trade deal will involve compromises: DPM Gan The Straits Times",
+    "published_at": "2026-11-26T10:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
     "topics": [
       "Tarifas e comércio"
     ],
@@ -19580,6 +20485,28 @@
     "published_at": "2026-11-26T08:15:17+00:00",
     "first_seen_at": "2026-11-26T12:21:48+00:00",
     "topics": [],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
+    "id": "054266c38b65e1866a27",
+    "country": "Singapura",
+    "category": "Economia",
+    "source": "Google News · Economia · Singapura",
+    "source_type": "Imprensa / agregador",
+    "source_id": "sg-economy",
+    "publisher": "The Straits Times",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeFRoOW5zd01fcTBhRWQtTU1MaGFSWWtvT05fU0FUdnRrdXF5bW0zYzUxR2FrY1QwRThnNHlBMWtjRzBoQ3RvbWt2OVBCb3p5aWY4Z2lpOVUyaUNIMXZFdURudjR1RGNZVk9JYzUyd0pXUGZXa3NWRk9HY3NpYzFwYTJrT3JIVEQtZlRCOXZrZ1B3TWpXOGlKUk9XMUZLWG1sM0pKeGVtbjJiMnhicmh0S1lmRkxYeGpYZURLQ0lNLXFHcFAxZ192NmFkTHFZUQ?oc=5",
+    "original_title": "Investment-linked insurance v participating plans: What drives demand and which suits you better - The Straits Times",
+    "original_summary": "Investment-linked insurance v participating plans: What drives demand and which suits you better The Straits Times",
+    "published_at": "2026-11-26T08:15:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Investimento e empresas"
+    ],
     "translation_status": "pending",
     "translated_title": "",
     "translated_summary": "",
@@ -22960,6 +23887,26 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "5eec47cca5bbcaff0c22",
+    "country": "Coreia do Sul",
+    "category": "Política",
+    "source": "Google News · 한국 – 정치",
+    "source_type": "Imprensa / agregador",
+    "source_id": "kr-politics",
+    "publisher": "대한민국 정책브리핑",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WX0lpLXYyV21oNWtqNFE5V3gyWExTVkNXeVh3YTdvQlk2X1FuUXM2WWk4MDhTTFRLeVdfX3daLXZHUXV5UzQxOUppS1NjbE9sTTBJUDhWTXY4UGdrN1lXaGk4X1BOZjA4bWc?oc=5",
+    "original_title": "배추에 젓갈 듬뿍…아낌없이 준비한 김장으로 겨울이 든든 - 대한민국 정책브리핑",
+    "original_summary": "배추에 젓갈 듬뿍…아낌없이 준비한 김장으로 겨울이 든든 대한민국 정책브리핑",
+    "published_at": "2026-11-26T04:47:11+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "Inverno tranquilo com kimjang preparado generosamente com muito peixe salgado e nabo... - Resumo de Políticas da Coreia do Sul",
+    "translated_summary": "Com muita conserva de peixe no repolho... Preparativos generosos para o kimchi de inverno, garantindo uma estação tranquila. Resumo das políticas da Coreia do Sul.",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:08+00:00"
+  },
+  {
     "id": "51a8e4c9ebe71feb4a3c",
     "country": "Braga",
     "category": "Atualidade",
@@ -23587,6 +24534,26 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "23e699d63b7552239c8d",
+    "country": "Coreia do Sul",
+    "category": "Política",
+    "source": "Google News · 한국 – 정치",
+    "source_type": "Imprensa / agregador",
+    "source_id": "kr-politics",
+    "publisher": "대한민국 정책브리핑",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13LS12ZUZIdXpCT2FLcG5ITi10dmhQTWotbTYtQ3dXVHJNdEFkVHUyVERyUTNzcDR1dUJsR09uT0RfczU4TGJ5c2J5T3lfTTByLUo3ZFBGMk80UFRaVnVDdExaanVkTFJOQnc?oc=5",
+    "original_title": "국제개발협력의 날 기념식 - 포토 | 멀티미디어 - 대한민국 정책브리핑",
+    "original_summary": "국제개발협력의 날 기념식 - 포토 | 멀티미디어 대한민국 정책브리핑",
+    "published_at": "2026-11-26T03:48:10+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "Cerimónia de Comemoração do Dia da Cooperação Internacional para o Desenvolvimento - Fotografia | Multimédia - Briefing sobre as Políticas da República da Coreia",
+    "translated_summary": "Cerimónia de Comemoração do Dia da Cooperação Internacional para o Desenvolvimento - Fotografia | Multimédia Korea Policy Briefing",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:17+00:00"
   },
   {
     "id": "07cf7964db9258fabb92",
@@ -24616,6 +25583,28 @@
     "original_summary": "US leaves door open to lower Singapore tariff deal even as it proposes 20% levy The Straits Times",
     "published_at": "2026-11-26T02:20:00+00:00",
     "first_seen_at": "2026-11-26T12:21:48+00:00",
+    "topics": [
+      "Tarifas e comércio"
+    ],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
+    "id": "1e42a950188f070b389a",
+    "country": "Singapura",
+    "category": "Economia",
+    "source": "Google News · Economia · Singapura",
+    "source_type": "Imprensa / agregador",
+    "source_id": "sg-economy",
+    "publisher": "The Straits Times",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZzUwcUp5VV9falBfTTA0QkQxaEE0cjNIRVZHeGZHUVhnTGRSWGszR1hzVWpDbnh3bXBuWjhYNExRU3A1ZmNWS05oaDAzelZQdUZ5V3F0Vmx2WXpsQ1VHaTgxR1ZoaXRmdzBrbTFtc1ZmSUg4RlVOTkRqS3p1MWZwYm1VQzdYdlFJbkg5ZHpBWWROZHgtbE9ZYmU4dEpYM2pOR3FhLXZYZHo0dzNBYnZpSlI1eWVieW8xVVduV2VXRkNTNUhrSjhYT3VaZw?oc=5",
+    "original_title": "US proposes new tariff of up to 20% on Singapore, but leaves the door open to a deal - The Straits Times",
+    "original_summary": "US proposes new tariff of up to 20% on Singapore, but leaves the door open to a deal The Straits Times",
+    "published_at": "2026-11-26T02:20:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
     "topics": [
       "Tarifas e comércio"
     ],
@@ -30925,6 +31914,28 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "2f5725f30f375b485d5e",
+    "country": "Singapura",
+    "category": "Economia",
+    "source": "Google News · Economia · Singapura",
+    "source_type": "Imprensa / agregador",
+    "source_id": "sg-economy",
+    "publisher": "The Straits Times",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbDBmNFE5NWhHYWQ5eUpRNDF1aHdFWHRBMmRHNlZnRHpzalo5QmtKajlPNEQxYjcxaWFqZnJUSzEwMDZ3eF9BM05ob0oxNUthSE1Bd3huR1o1UUlYaER3c1U2X24tcFVrQlBXVVk0ZmxSWTNJY3BSRmlDUW9IOTd6RlB2T1Fxb1NWamowZlI0ZGlQdGhsaUtEUDNoZ2JyZEpRRU1aVlFRWktaR1NONWVnRWlyWkhjXzNhUjVjbGlWMlFURHd4NTJjbWIwcnl4YUdJQnhSUmdXVWQ5VW1vcldDUEdn?oc=5",
+    "original_title": "US moots tariffs of up to 20% on S’pore goods - The Straits Times",
+    "original_summary": "US moots tariffs of up to 20% on S’pore goods The Straits Times",
+    "published_at": "2026-11-25T13:34:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Tarifas e comércio"
+    ],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
     "id": "21edb14b720ec760b0b0",
     "country": "Alemanha",
     "category": "Política",
@@ -36991,6 +38002,26 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "06132da423afbbd67ea9",
+    "country": "Coreia do Sul",
+    "category": "Automóvel",
+    "source": "Google News · 한국 – 자동차",
+    "source_type": "Imprensa / agregador",
+    "source_id": "kr-auto",
+    "publisher": "머니투데이",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Kc0VzMDhvX1JrNnF4WDVLQkMzVExtcGRLUzUyRWJObVNaNTEyWlgwUWFKV3dKT3JOMEgyZkk2cW9TUm1iSkdFLWxOVUdpeGduWFZ2TVhMVU95QzVHYWs3NHhuTEl3S0RCOE9JVlIwZ1dxRWtEamRLeVktZmxiejjSAX9BVV95cUxNSnNFczA4b19SazZxeFg1S0JDM1RMbXBkS1M1MkViTm1TWjUxMlpYMFFhSld3Sk9yTjBIMmZJNnFvU1JtYkpHRS1sTlVHaXhnblhWdk1YTFVPeUM1R2FrNzR4bkxJd0tEQjhPSVZSMGdXcUVrRGpkS3lZLWZsYno4?oc=5",
+    "original_title": "미국·유럽·국내까지 '지뢰밭'..한국車 2027년 위험? - 머니투데이 - 머니투데이",
+    "original_summary": "미국·유럽·국내까지 '지뢰밭'..한국車 2027년 위험? - 머니투데이 머니투데이",
+    "published_at": "2026-11-25T06:50:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "\"Campo minado\" nos EUA, na Europa e no mercado interno... Os automóveis coreanos estarão em risco em 2027? - MoneyToday - MoneyToday",
+    "translated_summary": "\"Campo minado\" nos EUA, na Europa e no mercado interno... Os automóveis coreanos em risco em 2027? - MoneyToday MoneyToday",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:26+00:00"
+  },
+  {
     "id": "a7b9694a4b7184d1486f",
     "country": "Índia",
     "category": "Economia",
@@ -38348,6 +39379,29 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "87f1e2a299aa4d02d5a5",
+    "country": "Japão",
+    "category": "Automóvel",
+    "source": "Google News · japonês",
+    "source_type": "Imprensa / agregador",
+    "source_id": "japan-auto-search",
+    "publisher": "トヨタ自動車株式会社 公式企業サイト",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91UDBVM2dvbkwwbFM3TmxOVGRYRUljcWE1V19tZGZRTTJDY2haRmdjM0J5Qmp1eExnTmc4UEVJOTNUZURvYi12aWJreERkV2Q2ZFBwMDhXQlk5ekd0emJldnNnNXI?oc=5",
+    "original_title": "新型カムリを発売 | トヨタ | グローバルニュースルーム - トヨタ自動車株式会社 公式企業サイト",
+    "original_summary": "新型カムリを発売 | トヨタ | グローバルニュースルーム トヨタ自動車株式会社 公式企業サイト",
+    "published_at": "2026-11-25T04:44:30+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Toyota",
+      "Investimento e empresas"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Lançamento do novo Camry | Toyota | Sala de Imprensa Global - Site oficial da Toyota Motor Corporation",
+    "translated_summary": "Lançamento do novo Camry | Toyota | Sala de Imprensa Global — Site oficial da Toyota Motor Corporation",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:46:51+00:00"
+  },
+  {
     "id": "48728bc23c2db5462fac",
     "country": "Índia",
     "category": "Automóvel",
@@ -39092,6 +40146,28 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "b2db83902fa997e4f98f",
+    "country": "China",
+    "category": "Economia",
+    "source": "Google News · Economia · China",
+    "source_type": "Imprensa / agregador",
+    "source_id": "china-economy",
+    "publisher": "中国日报网",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WM3dKSjlBQlRXb0xsYkR2VDJIV0tNVUZxQ0lXTlM2dDZMYm03WXNudFpwNFg3VVJsdDVzd004SzZiQVIwZWdIV2ZNaVYzMXpTX1llYnp0blBZY2VDcHhXS3ZmOWR1OEphSDJjeGZOeHJFZGtNdFdCcDhqYVA?oc=5",
+    "original_title": "中国有数｜一张“网”背后的中国经济底气 - 中国日报网",
+    "original_summary": "中国有数｜一张“网”背后的中国经济底气 中国日报网",
+    "published_at": "2026-11-25T03:21:51+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Crescimento e PIB"
+    ],
+    "translation_status": "translated",
+    "translated_title": "A China tem números | A força da economia chinesa por trás de uma \"rede\" - China Daily",
+    "translated_summary": "Números da China | A força da economia chinesa por trás de uma \"rede\" China Daily Online",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:25+00:00"
   },
   {
     "id": "b5fc37bedafe7c91cf7d",
@@ -42972,6 +44048,26 @@
     "topics": [
       "Crescimento e PIB"
     ],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
+    "id": "9b01f1f8faff3877ddec",
+    "country": "Portugal",
+    "category": "Economia",
+    "source": "Google News · Economia portuguesa",
+    "source_type": "Imprensa / agregador",
+    "source_id": "pt-economy-search",
+    "publisher": "Jornal de Negócios",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNQ0dkTm9FTzRTYmRTcXVSQ3FqeHdDLUN5blVjbkFib051NTVqZ08wU2JKYkkwbUtQMXZKTW1BNDJtU1MyZ3RzZXpWbVhuUEtSek1wVVdXUlRpOU1SNy1yTjg2aWRDalNBNDY1UmRyU0VNYWNFZTExeUs4U3dfeVVBNzNnUXc4MHlKNXlOTGt3TmJjaUJkMzg3SXh6N0wwbkpSa0NsWFlwaExkTmRvdjBLaFFlN1lBci1iSlZCX1RObzZWdF9Wa3NUR3hiRkpvMERrTUhHb056RUVYNkdWT0w0N3JPTXpKektMaUtJcS1BYVczLU5weUJ3dw?oc=5",
+    "original_title": "Bruxelas desvaloriza eventual défice de 0,2% em 2027. \"Ainda fica perto do equilíbrio\", diz Dombrovskis - Jornal de Negócios",
+    "original_summary": "Bruxelas desvaloriza eventual défice de 0,2% em 2027. \"Ainda fica perto do equilíbrio\", diz Dombrovskis Jornal de Negócios",
+    "published_at": "2026-11-24T16:54:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
     "translation_status": "pending",
     "translated_title": "",
     "translated_summary": "",
@@ -48610,6 +49706,28 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "6bb10c41ec3417dc4677",
+    "country": "Taiwan",
+    "category": "Política",
+    "source": "Google News · 台灣 – 政治",
+    "source_type": "Imprensa / agregador",
+    "source_id": "tw-politics",
+    "publisher": "中華民國外交部全球資訊網",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VR1pnQ2ZFcy1EZ3ZWUmQ0N2k4S21mZ29tc3A3NV9mN0xLWXJwa2NMN042UE9Vc2poVGt5TGdoYVJ5RUdVNzh4alFaRHVpSnRTU2p6UThVYnhjY1VyNUVpejkwS2I0UQ?oc=5",
+    "original_title": "外交部政務次長吳志中接見「全球台灣客家聯合總會」回國參訪團 - 中華民國外交部全球資訊網",
+    "original_summary": "外交部政務次長吳志中接見「全球台灣客家聯合總會」回國參訪團 中華民國外交部全球資訊網",
+    "published_at": "2026-11-24T08:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Geopolítica"
+    ],
+    "translation_status": "translated",
+    "translated_title": "O Secretário de Estado dos Negócios Estrangeiros, Wu Chih-chung, recebe a delegação da \"Federação Mundial de Hakka de Taiwan\" em visita ao país - Portal Global do Ministério dos Negócios Estrangeiros da República da China",
+    "translated_summary": "O Vice-Ministro dos Negócios Estrangeiros, Wu Chih-chung, recebe a delegação da \"Federação Mundial dos Hakka de Taiwan\" que regressou ao país para uma visita MOFA Taiwan Global Website",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:44+00:00"
+  },
+  {
     "id": "46ee8d226694692b282e",
     "country": "Portugal",
     "category": "Economia",
@@ -52808,6 +53926,26 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "8a9a5e6f305c5347698a",
+    "country": "Singapura",
+    "category": "Economia",
+    "source": "Google News · Economia · Singapura",
+    "source_type": "Imprensa / agregador",
+    "source_id": "sg-economy",
+    "publisher": "The Straits Times",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZXQtRGdtQ1l5enQ2c0pmWms5Q1ZKazhuUENwQWE5RkFaRm00U0wyRmQxWXhjTEtIcTNDa1BlRlpwa0tZYTZXSzB6OVB4bTNQbGtzS0ZsWnBBNV9zZzU5enFTOFRQYzU3Rk9BVm5ual8xM2d4ZU9hRnROQ1lJcEZRVTNtQ0ZDZFFJdWtQLTA4bkJaQS1HNnFJRTJOekl1d3FsU1YyRG1UclZiU2ZNT0JHX1ZsZnNhN01LcWx0dkdnYWYxZks1bGJz?oc=5",
+    "original_title": "Singapore, Australia expand essential supplies pact, sign landmark carbon storage agreement - The Straits Times",
+    "original_summary": "Singapore, Australia expand essential supplies pact, sign landmark carbon storage agreement The Straits Times",
+    "published_at": "2026-11-24T01:51:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
     "id": "739d3ea3e2a1f3e6e1e2",
     "country": "Coreia do Sul",
     "category": "Política",
@@ -53373,6 +54511,29 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "d2ef71e618efee860248",
+    "country": "China",
+    "category": "Economia",
+    "source": "Google News · Economia · China",
+    "source_type": "Imprensa / agregador",
+    "source_id": "china-economy",
+    "publisher": "人民日报",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YT2hSZE1zbHJpa3A3TlFZNGRsSmpMQUhXZlc0WGtKUmVEY0s2NV9zN3V2WGNnMHdFUVhfNHNra0Nzem5ZMGxvYXdHcVNtRUVXc0VQZHdzVTV1MVU4cS1La3dpV1FHbUlLeUVjSWI1R0Q1YURKdktDVk1IdTNwS1k?oc=5",
+    "original_title": "国务院台办与中国进出口银行签署“十五五”时期促进两岸融合发展金融合作协议 - 人民日报",
+    "original_summary": "国务院台办与中国进出口银行签署“十五五”时期促进两岸融合发展金融合作协议 人民日报",
+    "published_at": "2026-11-24T00:36:40+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Tarifas e comércio",
+      "Eleições e governação"
+    ],
+    "translation_status": "translated",
+    "translated_title": "O Gabinete dos Assuntos de Taiwan do Conselho de Estado e o Banco de Importação e Exportação da China assinam um acordo de cooperação financeira para promover o desenvolvimento integrado entre os dois lados do Estreito de Taiwan durante o 15.º Plano Quinquenal - Diário do Povo",
+    "translated_summary": "O Gabinete dos Assuntos de Taiwan do Conselho de Estado e o Banco de Importação e Exportação da China assinam um acordo de cooperação financeira para promover o desenvolvimento integrado entre os dois lados do Estreito de Taiwan durante o 15.º Plano Quinquenal Diário do Povo",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:48:28+00:00"
   },
   {
     "id": "0be70e0b037a6d5f64a2",
@@ -55703,6 +56864,26 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "bfdda860822305f7d297",
+    "country": "Dinamarca",
+    "category": "Política",
+    "source": "Google News · Dinamarca política",
+    "source_type": "Imprensa / agregador",
+    "source_id": "dk-politics-google",
+    "publisher": "Aftenposten",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMWpKWXRqZzNwNzdha0lmdW9ZWEFySDRYdDMwX0o5Sm1pVWxFVjRNQzRseU9jR0xKU1o0TlJhcEVldUd4TkN4UUt4VHlvZExYVDRhRC0wWmVlMjM0WGJBUTFObDFfQ1pDM2dla0RIc1ZscnktUk1LbC10WFRkUWZWN0NoNnU3cS1Jd2JabkJPOUVpaG95Q0RlRzJQTGxpbnpadDd4MnlYZjV3TUEycHVhamxDaw?oc=5",
+    "original_title": "Dansk høyesterett: Oppsigelser i «getto-område» var ikke diskriminering - Aftenposten",
+    "original_summary": "Dansk høyesterett: Oppsigelser i «getto-område» var ikke diskriminering Aftenposten",
+    "published_at": "2026-11-23T17:41:53+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "Supremo Tribunal dinamarquês: os despejos na \"zona do gueto\" não foram discriminação - Aftenposten",
+    "translated_summary": "Supremo Tribunal da Dinamarca: Os despejos na \"zona do gueto\" não foram discriminatórios Aftenposten",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:46:48+00:00"
+  },
+  {
     "id": "941b5f696f0f1e89e604",
     "country": "Alemanha",
     "category": "Automóvel",
@@ -57875,6 +59056,28 @@
     "last_translation_attempt_at": "2026-11-23T20:10:13+00:00"
   },
   {
+    "id": "e0490d8bf6cb988597ca",
+    "country": "Portugal",
+    "category": "Economia",
+    "source": "Google News · Economia portuguesa",
+    "source_type": "Imprensa / agregador",
+    "source_id": "pt-economy-search",
+    "publisher": "Jornal de Negócios",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUDhjTzZtbkRkbmhZNnNvcTYzUzg2WHNtZVBNb2hCUE1CZnZ6Y0pCZmU2b1RMSGYtd3lOem93MDdvUzdBR0twMVJiLUpsYzlHTkhmNHAwdEpSYXhHSUJ6bC10RG54eVN2Q25LcFZ2bUJYVHFfZ0dtX2RKZko5QVBvSmZMQVlCX09zcnYxSWV6MTg3MzNKYk9Yc09TUmhDaWJzcnpvYjd2d2c4ZEZMMW5MaGcxYmdzLVVJVUFOU0pSZw?oc=5",
+    "original_title": "Endividamento da economia cai abaixo dos 280% do PIB no terceiro trimestre - Jornal de Negócios",
+    "original_summary": "Endividamento da economia cai abaixo dos 280% do PIB no terceiro trimestre Jornal de Negócios",
+    "published_at": "2026-11-23T12:27:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Crescimento e PIB"
+    ],
+    "translation_status": "pending",
+    "translated_title": "",
+    "translated_summary": "",
+    "translated_lang": "",
+    "last_translation_attempt_at": ""
+  },
+  {
     "id": "773245709053e67f6980",
     "country": "Índia",
     "category": "Economia",
@@ -58518,6 +59721,28 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "fe3c037c01b7497c305b",
+    "country": "Taiwan",
+    "category": "Política",
+    "source": "Google News · 台灣 – 政治",
+    "source_type": "Imprensa / agregador",
+    "source_id": "tw-politics",
+    "publisher": "經濟日報",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN0M2bUlBTmNrWHhYTFdiLXFibGx5bXhnbW5FOEtGenpwU1N0YU5zbzRET01sd0FtZmU1WVFfUlktOXBXenplQ0NnTG5WMTVxUFRVLW9FVV9KNnRQSGZELUlhdHlyYzYxd0xnS29ZOWRxdXplaWFhMEhfb3ltRWlRUtIBX0FVX3lxTE11OFUweHR0bVlCa2NDMTAzWEZkaXBwTm85Y3Q3RF85VGJuOWRVV0wzY0tRQlFHUTVaU3VfdWFZRThOWjM3VWs5RXFxbmplQ0l0d1B4Z0d0RzNSb29iWS04?oc=5",
+    "original_title": "數發部：台灣政府網路日均抵禦280萬次網攻 實戰累積應變經驗 - 經濟日報",
+    "original_summary": "數發部：台灣政府網路日均抵禦280萬次網攻 實戰累積應變經驗 經濟日報",
+    "published_at": "2026-11-23T11:30:51+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Crescimento e PIB"
+    ],
+    "translation_status": "translated",
+    "translated_title": "Ministério da Digitalização: A rede do governo de Taiwan sofre, em média, 2,8 milhões de ciberataques por dia, acumulando experiência de resposta em situações reais - Economic Daily News",
+    "translated_summary": "Ministério da Ciência e Tecnologia Digital: A rede do governo de Taiwan repele, em média, 2,8 milhões de ciberataques por dia, acumulando experiência de resposta em situações reais – Economic Daily News",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:41+00:00"
   },
   {
     "id": "bb5c1b78f85045bce35d",
@@ -61063,6 +62288,28 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "756c1be82e642fb17160",
+    "country": "Taiwan",
+    "category": "Política",
+    "source": "Google News · 台灣 – 政治",
+    "source_type": "Imprensa / agregador",
+    "source_id": "tw-politics",
+    "publisher": "中華民國外交部全球資訊網",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pZWFycVZKa0NJYUlwWk1oX2IxeWxNQ1pKeWpqTFhVcDJKSlNMQ0dpZGFRTjlUTDRiQzBVR190UnkzUU5HUXRscjI5NjVIQW56TlV0N3BHN1Z4d0V2ZUk2endkVnRmUQ?oc=5",
+    "original_title": "外交部誠摯歡迎美國聯邦參議院外交委員會民主黨首席議員夏欣及共和黨參議員匡希恆率跨黨派參議員訪問台灣 - 中華民國外交部全球資訊網",
+    "original_summary": "外交部誠摯歡迎美國聯邦參議院外交委員會民主黨首席議員夏欣及共和黨參議員匡希恆率跨黨派參議員訪問台灣 中華民國外交部全球資訊網",
+    "published_at": "2026-11-23T08:00:00+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Geopolítica"
+    ],
+    "translation_status": "translated",
+    "translated_title": "O Ministério dos Negócios Estrangeiros dá as mais sinceras boas-vindas à visita a Taiwan da senadora democrata Rashida Tlaib, presidente da Comissão dos Negócios Estrangeiros do Senado dos Estados Unidos, e do senador republicano John Cornyn, à frente de uma delegação bipartidária de senadores - Portal Global de Informação do Ministério dos Negócios Estrangeiros da República da China",
+    "translated_summary": "O Ministério dos Negócios Estrangeiros dá as mais sinceras boas-vindas à visita a Taiwan da senadora democrata Rashida Tlaib, presidente da Comissão dos Negócios Estrangeiros do Senado dos Estados Unidos, e do senador republicano Kevin Cramer, à frente de uma delegação bipartidária de senadores. Portal do Ministério dos Negócios Estrangeiros da República da China (Taiwan)",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:37+00:00"
   },
   {
     "id": "9950586a7eff73c74329",
@@ -68248,6 +69495,28 @@
     "last_translation_attempt_at": ""
   },
   {
+    "id": "a18ea76c67e89d59d3d0",
+    "country": "Coreia do Sul",
+    "category": "Automóvel",
+    "source": "Google News · 한국 – 자동차",
+    "source_type": "Imprensa / agregador",
+    "source_id": "kr-auto",
+    "publisher": "MTN 머니투데이방송",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpZG00dFU5MzJHSkdQVnRhMWRwUUZtZUw3MlZRRlZ6VjdqQklpem4tRGJORnZIb0tQWWoxMUZGT1E5bEtkdkRFTkV0d0ZyaU9fVnB3WnR5ZXozX25nV0Rr?oc=5",
+    "original_title": "중국산 전기차 점유율 상승폭 韓 3위…4년새 32.8%p 급등 - MTN 머니투데이방송",
+    "original_summary": "중국산 전기차 점유율 상승폭 韓 3위…4년새 32.8%p 급등 MTN 머니투데이방송",
+    "published_at": "2026-11-22T10:01:25+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [
+      "Veículos elétricos"
+    ],
+    "translation_status": "translated",
+    "translated_title": "A Coreia do Sul ocupa o 3.º lugar no aumento da quota de mercado dos veículos elétricos chineses… Aumento acentuado de 32,8 pontos percentuais em 4 anos - MTN Money Today Broadcasting",
+    "translated_summary": "A Coreia do Sul ocupa o 3.º lugar no aumento da quota de mercado dos veículos elétricos chineses... Aumento acentuado de 32,8 pontos percentuais em 4 anos MTN Money Today Broadcasting",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:31+00:00"
+  },
+  {
     "id": "59f5eebcd2d22867b115",
     "country": "China",
     "category": "Política",
@@ -70533,6 +71802,26 @@
     "translated_summary": "",
     "translated_lang": "",
     "last_translation_attempt_at": ""
+  },
+  {
+    "id": "c1f5d2307e8986dacfb5",
+    "country": "Coreia do Sul",
+    "category": "Automóvel",
+    "source": "Google News · 한국 – 자동차",
+    "source_type": "Imprensa / agregador",
+    "source_id": "kr-auto",
+    "publisher": "연합뉴스 한민족센터",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mU1gxTDRKTXQ1bmNycFV0ZGJOY3pCdWxfc0RXRHNmSDNsYTdZX1ZIanMxNWlsX0VYLXZxTUZRLWJCOFJ2d1lVdnliS2VibWtDanB6S3R3MENCNGMyRzZOdlRwRTYxRWZNQWdxMnJoc1dOVUZP?oc=5",
+    "original_title": "테슬라 돌풍에 對중국 자동차 무역적자 6조원 역대 최대(종합) - 연합뉴스 한민족센터",
+    "original_summary": "테슬라 돌풍에 對중국 자동차 무역적자 6조원 역대 최대(종합) 연합뉴스 한민족센터",
+    "published_at": "2026-11-22T04:01:47+00:00",
+    "first_seen_at": "2026-11-28T22:46:21+00:00",
+    "topics": [],
+    "translation_status": "translated",
+    "translated_title": "Défice comercial recorde de 6 biliões de KRW no setor automóvel com a China devido ao impacto da Tesla (resumo) - Yonhap News, Centro da Nação Coreana",
+    "translated_summary": "Défice comercial automóvel com a China atinge valor recorde de 6 biliões de wones devido ao boom da Tesla (resumo) Yonhap News, Centro da Nação Coreana",
+    "translated_lang": "pt",
+    "last_translation_attempt_at": "2026-11-28T22:47:34+00:00"
   },
   {
     "id": "809b22ca2439aa657f34",
