@@ -1,102 +1,102 @@
 {
-  "last_run": "2026-12-18T08:15:48+00:00",
+  "last_run": "2026-12-18T15:01:34+00:00",
   "first_run_at": "2026-11-06T01:57:53+00:00",
   "target_lang": "pt",
-  "articles_total": 14344,
+  "articles_total": 14256,
   "archive_days": 30,
-  "added": 167,
+  "added": 172,
   "translated_this_run": 40,
   "translation_failed_this_run": 0,
   "sources_total": 62,
   "sources_ok": 54,
   "sources_failed": [
     {
-      "source": "sg-politics",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Singapore+%28government+OR+parliament+OR+trade+policy+OR+legislation%29+when%3A7d&hl=en-SG&gl=SG&c"
+      "source": "china-auto-zh",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD+%E6%B1%BD%E8%BD%A6+%E6%96%B0%E8%83%BD%E6%BA%90%E6%B1%BD%E8%BD%A6+%E7%94%B5%E6%B"
     },
     {
-      "source": "sg-auto",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Singapore+%28electric+vehicles+OR+automotive+industry+OR+autonomous+vehicles+OR+EV+charging%29+whe"
+      "source": "japan-auto-search",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E6%97%A5%E6%9C%AC+%28%E8%87%AA%E5%8B%95%E8%BB%8A+OR+%E3%83%88%E3%83%A8%E3%82%BF+OR+%E3%83%9B%E3%8"
     },
     {
-      "source": "bosch-strategy-en",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Robert+Bosch%22+%28earnings+OR+financial+results+OR+restructuring+OR+investment+OR+strategy%29+"
+      "source": "tw-auto",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%8F%B0%E7%81%A3+%28%E9%9B%BB%E5%8B%95%E8%BB%8A+OR+%E6%B1%BD%E8%BB%8A%E7%94%A2%E6%A5%AD+OR+%E8%B"
     },
     {
-      "source": "bosch-labor-de",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Bosch%22+%28Stellenabbau+OR+Besch%C3%A4ftigte+OR+Betriebsrat+OR+Jobs+OR+Tarifverhandlungen+OR+E"
+      "source": "bosch-mobility-de",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Bosch%22+%28Mobility+OR+Elektroauto+OR+Antrieb+OR+Bremssystem+OR+autonomes+Fahren+OR+Wasserstof"
     },
     {
-      "source": "pt-auto-search",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Portugal+%28%22ind%C3%BAstria+autom%C3%B3vel%22+OR+%22setor+autom%C3%B3vel%22+OR+%22ve%C3%ADculos+"
+      "source": "bosch-mobility-en",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Bosch%22+%28automotive+OR+mobility+OR+brake+OR+ADAS+OR+electric+vehicle+OR+hydrogen%29+when%3A7"
     },
     {
-      "source": "braga-ominho",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aominho.pt+Braga+when%3A7d&hl=pt-PT&gl=PT&ceid=PT%3Apt-150"
+      "source": "bosch-technology-en",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Bosch%22+%28semiconductors+OR+artificial+intelligence+OR+sensors+OR+software+defined+vehicle%29"
     },
     {
-      "source": "braga-vmtv",
-      "error": "ValueError: Invalid RSS: <unknown>:94:2: mismatched tag"
+      "source": "bosch-labor-en",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Bosch%22+%28job+cuts+OR+layoffs+OR+workers+OR+hiring+OR+works+council%29+when%3A7d&hl=en-US&gl="
     },
     {
-      "source": "dk-auto-google",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Danmark+%28bilindustri+OR+elbiler+OR+bilsalg+OR+bilafgift+OR+bilproduktion+OR+ladestandere%29+when"
+      "source": "china-economy",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD+%28%E7%BB%8F%E6%B5%8E+OR+GDP+OR+%E5%87%BA%E5%8F%A3+OR+%E6%8A%95%E8%B5%84+OR+%E5"
     }
   ],
   "items_seen_by_source": {
-    "chinanews-politics": 13,
-    "chinanews-economy": 0,
+    "chinanews-politics": 9,
+    "chinanews-economy": 4,
     "china-politics-search": 0,
     "china-auto-carnewschina": 10,
     "china-auto-cnevpost": 40,
-    "china-auto-zh": 10,
     "japan-politics-nhk": 40,
     "japan-politics-search": 0,
     "japan-auto-carwatch": 30,
-    "japan-auto-search": 40,
     "de-politics": 40,
     "de-auto": 40,
     "kr-politics": 40,
     "kr-auto": 40,
     "tw-politics": 40,
-    "tw-auto": 40,
     "in-politics": 40,
-    "in-auto": 31,
+    "in-auto": 32,
+    "sg-politics": 40,
+    "sg-auto": 23,
     "bosch-official-de": 2,
-    "bosch-strategy-de": 7,
-    "bosch-mobility-de": 1,
-    "bosch-mobility-en": 12,
-    "bosch-manufacturing-de": 7,
-    "bosch-rexroth-de": 2,
+    "bosch-strategy-de": 6,
+    "bosch-strategy-en": 2,
+    "bosch-manufacturing-de": 6,
+    "bosch-rexroth-de": 1,
     "bosch-technology-de": 6,
-    "bosch-technology-en": 6,
-    "bosch-labor-en": 0,
-    "bosch-portugal-pt": 4,
-    "de-bundesregierung-official": 11,
+    "bosch-labor-de": 7,
+    "bosch-portugal-pt": 3,
+    "de-bundesregierung-official": 12,
     "de-bundestag-official": 3,
-    "kr-koreaherald-business": 9,
-    "kr-yonhap-national": 7,
+    "kr-koreaherald-business": 8,
+    "kr-yonhap-national": 8,
     "tw-taipeitimes": 3,
     "in-etauto-industry": 20,
-    "in-etauto-components": 9,
-    "sg-straitstimes": 3,
-    "china-scmp-china": 18,
-    "china-economy": 35,
+    "in-etauto-components": 7,
+    "sg-straitstimes": 2,
+    "china-scmp-china": 16,
     "jp-economy": 35,
     "de-economy": 35,
     "kr-economy": 35,
     "tw-economy": 35,
     "in-economy": 35,
     "sg-economy": 35,
-    "pt-politics-rtp": 10,
+    "pt-politics-rtp": 9,
+    "pt-auto-search": 35,
     "pt-economy-rtp": 50,
     "pt-economy-search": 35,
-    "braga-diario-minho": 10,
-    "braga-correio-minho": 5,
-    "braga-bragatv": 1,
+    "braga-diario-minho": 9,
+    "braga-correio-minho": 4,
+    "braga-ominho": 26,
+    "braga-bragatv": 2,
+    "braga-vmtv": 0,
     "dk-politics-dr": 20,
-    "dk-politics-google": 16,
+    "dk-politics-google": 18,
+    "dk-auto-google": 10,
     "dk-auto-fdm": 0,
-    "dk-economy-google": 24
+    "dk-economy-google": 22
   }
 }
