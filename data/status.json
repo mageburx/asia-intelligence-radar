@@ -1,22 +1,55 @@
 {
-  "last_run": "2026-12-18T02:15:22+00:00",
+  "last_run": "2026-12-18T08:15:48+00:00",
   "first_run_at": "2026-11-06T01:57:53+00:00",
   "target_lang": "pt",
-  "articles_total": 14408,
+  "articles_total": 14344,
   "archive_days": 30,
-  "added": 58,
+  "added": 167,
   "translated_this_run": 40,
   "translation_failed_this_run": 0,
   "sources_total": 62,
-  "sources_ok": 62,
-  "sources_failed": [],
+  "sources_ok": 54,
+  "sources_failed": [
+    {
+      "source": "sg-politics",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Singapore+%28government+OR+parliament+OR+trade+policy+OR+legislation%29+when%3A7d&hl=en-SG&gl=SG&c"
+    },
+    {
+      "source": "sg-auto",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Singapore+%28electric+vehicles+OR+automotive+industry+OR+autonomous+vehicles+OR+EV+charging%29+whe"
+    },
+    {
+      "source": "bosch-strategy-en",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Robert+Bosch%22+%28earnings+OR+financial+results+OR+restructuring+OR+investment+OR+strategy%29+"
+    },
+    {
+      "source": "bosch-labor-de",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Bosch%22+%28Stellenabbau+OR+Besch%C3%A4ftigte+OR+Betriebsrat+OR+Jobs+OR+Tarifverhandlungen+OR+E"
+    },
+    {
+      "source": "pt-auto-search",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Portugal+%28%22ind%C3%BAstria+autom%C3%B3vel%22+OR+%22setor+autom%C3%B3vel%22+OR+%22ve%C3%ADculos+"
+    },
+    {
+      "source": "braga-ominho",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aominho.pt+Braga+when%3A7d&hl=pt-PT&gl=PT&ceid=PT%3Apt-150"
+    },
+    {
+      "source": "braga-vmtv",
+      "error": "ValueError: Invalid RSS: <unknown>:94:2: mismatched tag"
+    },
+    {
+      "source": "dk-auto-google",
+      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Danmark+%28bilindustri+OR+elbiler+OR+bilsalg+OR+bilafgift+OR+bilproduktion+OR+ladestandere%29+when"
+    }
+  ],
   "items_seen_by_source": {
-    "chinanews-politics": 10,
-    "chinanews-economy": 3,
+    "chinanews-politics": 13,
+    "chinanews-economy": 0,
     "china-politics-search": 0,
     "china-auto-carnewschina": 10,
     "china-auto-cnevpost": 40,
-    "china-auto-zh": 9,
+    "china-auto-zh": 10,
     "japan-politics-nhk": 40,
     "japan-politics-search": 0,
     "japan-auto-carwatch": 30,
@@ -29,29 +62,25 @@
     "tw-auto": 40,
     "in-politics": 40,
     "in-auto": 31,
-    "sg-politics": 40,
-    "sg-auto": 23,
     "bosch-official-de": 2,
     "bosch-strategy-de": 7,
-    "bosch-strategy-en": 2,
     "bosch-mobility-de": 1,
-    "bosch-mobility-en": 11,
+    "bosch-mobility-en": 12,
     "bosch-manufacturing-de": 7,
     "bosch-rexroth-de": 2,
-    "bosch-technology-de": 5,
-    "bosch-technology-en": 5,
-    "bosch-labor-de": 7,
+    "bosch-technology-de": 6,
+    "bosch-technology-en": 6,
     "bosch-labor-en": 0,
-    "bosch-portugal-pt": 5,
+    "bosch-portugal-pt": 4,
     "de-bundesregierung-official": 11,
     "de-bundestag-official": 3,
-    "kr-koreaherald-business": 7,
-    "kr-yonhap-national": 8,
+    "kr-koreaherald-business": 9,
+    "kr-yonhap-national": 7,
     "tw-taipeitimes": 3,
     "in-etauto-industry": 20,
-    "in-etauto-components": 7,
-    "sg-straitstimes": 2,
-    "china-scmp-china": 21,
+    "in-etauto-components": 9,
+    "sg-straitstimes": 3,
+    "china-scmp-china": 18,
     "china-economy": 35,
     "jp-economy": 35,
     "de-economy": 35,
@@ -59,19 +88,15 @@
     "tw-economy": 35,
     "in-economy": 35,
     "sg-economy": 35,
-    "pt-politics-rtp": 11,
-    "pt-auto-search": 35,
+    "pt-politics-rtp": 10,
     "pt-economy-rtp": 50,
     "pt-economy-search": 35,
-    "braga-diario-minho": 11,
-    "braga-correio-minho": 6,
-    "braga-ominho": 28,
+    "braga-diario-minho": 10,
+    "braga-correio-minho": 5,
     "braga-bragatv": 1,
-    "braga-vmtv": 0,
     "dk-politics-dr": 20,
     "dk-politics-google": 16,
-    "dk-auto-google": 11,
     "dk-auto-fdm": 0,
-    "dk-economy-google": 21
+    "dk-economy-google": 24
   }
 }
