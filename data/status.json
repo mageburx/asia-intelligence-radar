@@ -1,80 +1,19 @@
 {
-  "last_run": "2026-12-21T15:00:47+00:00",
+  "last_run": "2026-12-21T22:35:14+00:00",
   "first_run_at": "2026-11-06T01:57:53+00:00",
   "target_lang": "pt",
-  "articles_total": 13564,
+  "articles_total": 13658,
   "archive_days": 30,
-  "added": 167,
+  "added": 169,
   "translated_this_run": 40,
   "translation_failed_this_run": 0,
   "sources_total": 62,
-  "sources_ok": 47,
-  "sources_failed": [
-    {
-      "source": "bosch-strategy-en",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Robert+Bosch%22+%28earnings+OR+financial+results+OR+restructuring+OR+investment+OR+strategy%29+"
-    },
-    {
-      "source": "bosch-mobility-en",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Bosch%22+%28automotive+OR+mobility+OR+brake+OR+ADAS+OR+electric+vehicle+OR+hydrogen%29+when%3A7"
-    },
-    {
-      "source": "bosch-technology-de",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Bosch%22+%28Halbleiter+OR+Sensoren+OR+K%C3%BCnstliche+Intelligenz+OR+Software+OR+Robotik%29+whe"
-    },
-    {
-      "source": "bosch-labor-de",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Bosch%22+%28Stellenabbau+OR+Besch%C3%A4ftigte+OR+Betriebsrat+OR+Jobs+OR+Tarifverhandlungen+OR+E"
-    },
-    {
-      "source": "bosch-portugal-pt",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%22Bosch%22+%28Braga+OR+Aveiro+OR+Ovar+OR+Portugal+OR+%22Car+Multimedia%22%29+when%3A7d+-%22Edo+Bo"
-    },
-    {
-      "source": "china-economy",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E4%B8%AD%E5%9B%BD+%28%E7%BB%8F%E6%B5%8E+OR+GDP+OR+%E5%87%BA%E5%8F%A3+OR+%E6%8A%95%E8%B5%84+OR+%E5"
-    },
-    {
-      "source": "kr-economy",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%ED%95%9C%EA%B5%AD+%28%EA%B2%BD%EC%A0%9C+OR+%EC%84%B1%EC%9E%A5%EB%A5%A0+OR+%EB%AC%BC%EA%B0%80+OR+%"
-    },
-    {
-      "source": "tw-economy",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%E5%8F%B0%E7%81%A3+%28%E7%B6%93%E6%BF%9F+OR+GDP+OR+%E5%87%BA%E5%8F%A3+OR+%E7%89%A9%E5%83%B9+OR+%E6"
-    },
-    {
-      "source": "sg-economy",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Singapore+%28economy+OR+GDP+OR+inflation+OR+MAS+OR+investment+OR+trade%29+when%3A7d&hl=en-SG&gl=SG"
-    },
-    {
-      "source": "pt-economy-search",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Portugal+%28economia+OR+infla%C3%A7%C3%A3o+OR+investimento+OR+exporta%C3%A7%C3%B5es+OR+PIB+OR+empr"
-    },
-    {
-      "source": "braga-diario-minho",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Adiariodominho.pt+Braga+when%3A7d&hl=pt-PT&gl=PT&ceid=PT%3Apt-150"
-    },
-    {
-      "source": "braga-ominho",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Aominho.pt+Braga+when%3A7d&hl=pt-PT&gl=PT&ceid=PT%3Apt-150"
-    },
-    {
-      "source": "dk-politics-google",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Danmark+(Folketinget+OR+regering+OR+politik+OR+udenrigspolitik+OR+erhvervspolitik)+when:7d&hl=no&g"
-    },
-    {
-      "source": "dk-auto-fdm",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site%3Afdm.dk%2Fnyheder+%28elbiler+OR+bilafgift+OR+bilmarked+OR+biler+OR+bilsalg%29+when%3A7d&hl=d"
-    },
-    {
-      "source": "dk-economy-google",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Danmark+(%C3%B8konomi+OR+inflation+OR+v%C3%A6kst+OR+investering+OR+eksport+OR+besk%C3%A6ftigelse+O"
-    }
-  ],
+  "sources_ok": 62,
+  "sources_failed": [],
   "items_seen_by_source": {
     "chinanews-politics": 17,
-    "chinanews-economy": 6,
-    "china-politics-search": 1,
+    "chinanews-economy": 5,
+    "china-politics-search": 0,
     "china-auto-carnewschina": 10,
     "china-auto-cnevpost": 40,
     "china-auto-zh": 9,
@@ -89,17 +28,22 @@
     "tw-politics": 40,
     "tw-auto": 40,
     "in-politics": 40,
-    "in-auto": 33,
+    "in-auto": 35,
     "sg-politics": 40,
-    "sg-auto": 21,
+    "sg-auto": 18,
     "bosch-official-de": 2,
     "bosch-strategy-de": 7,
-    "bosch-mobility-de": 0,
-    "bosch-manufacturing-de": 10,
+    "bosch-strategy-en": 3,
+    "bosch-mobility-de": 1,
+    "bosch-mobility-en": 13,
+    "bosch-manufacturing-de": 9,
     "bosch-rexroth-de": 0,
-    "bosch-technology-en": 6,
+    "bosch-technology-de": 5,
+    "bosch-technology-en": 4,
+    "bosch-labor-de": 7,
     "bosch-labor-en": 0,
-    "de-bundesregierung-official": 8,
+    "bosch-portugal-pt": 1,
+    "de-bundesregierung-official": 6,
     "de-bundestag-official": 1,
     "kr-koreaherald-business": 10,
     "kr-yonhap-national": 11,
@@ -107,17 +51,27 @@
     "in-etauto-industry": 20,
     "in-etauto-components": 13,
     "sg-straitstimes": 3,
-    "china-scmp-china": 18,
+    "china-scmp-china": 20,
+    "china-economy": 35,
     "jp-economy": 35,
     "de-economy": 35,
+    "kr-economy": 35,
+    "tw-economy": 35,
     "in-economy": 35,
-    "pt-politics-rtp": 4,
+    "sg-economy": 35,
+    "pt-politics-rtp": 10,
     "pt-auto-search": 35,
     "pt-economy-rtp": 50,
-    "braga-correio-minho": 7,
-    "braga-bragatv": 3,
+    "pt-economy-search": 35,
+    "braga-diario-minho": 13,
+    "braga-correio-minho": 8,
+    "braga-ominho": 28,
+    "braga-bragatv": 2,
     "braga-vmtv": 4,
     "dk-politics-dr": 20,
-    "dk-auto-google": 12
+    "dk-politics-google": 12,
+    "dk-auto-google": 10,
+    "dk-auto-fdm": 0,
+    "dk-economy-google": 17
   }
 }
