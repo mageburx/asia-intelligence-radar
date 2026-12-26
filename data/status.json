@@ -1,22 +1,18 @@
 {
-  "last_run": "2026-12-26T18:02:08+00:00",
+  "last_run": "2026-12-26T21:43:51+00:00",
   "first_run_at": "2026-11-06T01:57:53+00:00",
   "target_lang": "pt",
-  "articles_total": 12943,
+  "articles_total": 12946,
   "archive_days": 30,
-  "added": 74,
-  "translated_this_run": 0,
-  "translation_failed_this_run": 3,
+  "added": 52,
+  "translated_this_run": 40,
+  "translation_failed_this_run": 0,
   "sources_total": 62,
-  "sources_ok": 60,
+  "sources_ok": 61,
   "sources_failed": [
     {
-      "source": "japan-politics-nhk",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://news.web.nhk/n-data/conf/na/rss/cat4.xml"
-    },
-    {
-      "source": "dk-politics-dr",
-      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.dr.dk/nyheder/service/feeds/politik"
+      "source": "braga-vmtv",
+      "error": "ValueError: Invalid RSS: <unknown>:94:2: mismatched tag"
     }
   ],
   "items_seen_by_source": {
@@ -26,6 +22,7 @@
     "china-auto-carnewschina": 10,
     "china-auto-cnevpost": 40,
     "china-auto-zh": 8,
+    "japan-politics-nhk": 40,
     "japan-politics-search": 4,
     "japan-auto-carwatch": 30,
     "japan-auto-search": 40,
@@ -38,15 +35,15 @@
     "in-politics": 40,
     "in-auto": 40,
     "sg-politics": 40,
-    "sg-auto": 15,
+    "sg-auto": 17,
     "bosch-official-de": 1,
     "bosch-strategy-de": 11,
     "bosch-strategy-en": 4,
     "bosch-mobility-de": 0,
     "bosch-mobility-en": 10,
-    "bosch-manufacturing-de": 8,
+    "bosch-manufacturing-de": 4,
     "bosch-rexroth-de": 0,
-    "bosch-technology-de": 7,
+    "bosch-technology-de": 6,
     "bosch-technology-en": 5,
     "bosch-labor-de": 8,
     "bosch-labor-en": 0,
@@ -57,8 +54,8 @@
     "kr-yonhap-national": 7,
     "tw-taipeitimes": 1,
     "in-etauto-industry": 20,
-    "in-etauto-components": 12,
-    "sg-straitstimes": 1,
+    "in-etauto-components": 11,
+    "sg-straitstimes": 2,
     "china-scmp-china": 16,
     "china-economy": 35,
     "jp-economy": 35,
@@ -71,14 +68,14 @@
     "pt-auto-search": 35,
     "pt-economy-rtp": 50,
     "pt-economy-search": 35,
-    "braga-diario-minho": 12,
-    "braga-correio-minho": 9,
+    "braga-diario-minho": 13,
+    "braga-correio-minho": 10,
     "braga-ominho": 34,
     "braga-bragatv": 5,
-    "braga-vmtv": 1,
-    "dk-politics-google": 15,
-    "dk-auto-google": 10,
+    "dk-politics-dr": 20,
+    "dk-politics-google": 16,
+    "dk-auto-google": 11,
     "dk-auto-fdm": 0,
-    "dk-economy-google": 9
+    "dk-economy-google": 10
   }
 }
